@@ -1,0 +1,257 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- ================= HERO ================= -->
+<section id="top" class="hero">
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <p class="eyebrow" id="roleText"><span id="roleTextInner">{{ profile.hero.roles[0] }}</span><span class="caret" aria-hidden="true"></span></p>
+      <h1 class="hero-name">
+        {% for line in profile.hero.name_lines %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}
+      </h1>
+      <div class="divider"></div>
+      <p class="hero-lead">{{ profile.hero.lead|runs|safe }}</p>
+      <div class="hero-cta">
+        {% for cta in profile.hero.cta %}
+        <a href="{{ cta.href }}" class="btn btn-{{ cta.style }}">{{ cta.label }}</a>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="hero-photo reveal">
+      <div class="photo-frame">
+        <img src="{{ asset_prefix }}{{ profile.hero.photo }}" alt="{{ profile.hero.photo_alt }}" width="900" height="1157">
+      </div>
+      <div class="card loc-card">
+        <p class="loc-label">{{ profile.hero.location_label }}</p>
+        <p class="loc-city">{{ profile.hero.location }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ARCHITECTURE ================= -->
+<section id="architecture" class="arch">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">{{ profile.architecture.eyebrow }}</p>
+        <h2 class="sec-title">{{ profile.architecture.title }}</h2>
+      </div>
+      <p class="sec-note">{{ profile.architecture.note }}</p>
+    </div>
+
+    <div class="scene-frame" data-scene-frame="hub">
+      <span class="scene-badge"><i aria-hidden="true"></i>{{ profile.architecture.badge }}</span>
+      <span class="scene-hint">
+        <span class="h-desk">{{ profile.architecture.hint_desktop }}</span>
+        <span class="h-mob">{{ profile.architecture.hint_mobile }}</span>
+      </span>
+      <div class="scene-host" id="heroScene" data-scene="hub" aria-label="Architecture: a client request through CloudFront and WAF, the load balancer, two EC2 web servers and RDS, with S3 at the edge and a Transit Gateway plus Site-to-Site VPN to on-premises"></div>
+    </div>
+
+    <div class="scene-legend">
+      {% for item in profile.architecture.legend %}
+      <span class="legend-item"><span class="legend-line {{ item.style }}" aria-hidden="true"></span>{{ item.label }}</span>
+      {% endfor %}
+    </div>
+
+    <noscript>
+      <p class="noscript-note">The 3D diagram needs JavaScript. Every node is also listed as text on each project page.</p>
+    </noscript>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section reveal">
+  <div class="wrap about-grid">
+    <div>
+      <p class="eyebrow">{{ profile.about.eyebrow }}</p>
+      <h2 class="sec-title">
+        {% for line in profile.about.title_lines %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}
+      </h2>
+    </div>
+    <div class="prose">
+      {% for para in profile.about.paragraphs %}
+      <p>{{ para|runs|safe }}</p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="section reveal">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">{{ profile.services.eyebrow }}</p>
+        <h2 class="sec-title">{{ profile.services.title }}</h2>
+      </div>
+      <p class="sec-note">{{ profile.services.note }}</p>
+    </div>
+
+    <div class="services-grid">
+      {% for item in profile.services.cards %}
+      <article class="card service-card reveal" data-stagger="services">
+        <div class="service-top">
+          <p class="service-num">{{ item.num }}</p>
+          <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section reveal">
+  <div class="wrap">
+    <p class="eyebrow">{{ profile.projects_section.eyebrow }}</p>
+    <h2 class="sec-title">{{ profile.projects_section.title }}</h2>
+    <p class="sec-note wide">{{ profile.projects_section.note }}</p>
+
+    <div class="pipeline" id="pipeline">
+      <div class="pipeline-head">
+        <p class="pipeline-title">{{ profile.pipeline.eyebrow }}</p>
+        <p class="pipeline-note">{{ profile.pipeline.note }}</p>
+      </div>
+      <div class="pipeline-stages">
+        <span class="pipeline-track" aria-hidden="true"><span class="pipeline-fill" id="pipelineFill"></span></span>
+        {% for stage in profile.pipeline.stages %}
+        <div class="stage" data-stage="{{ loop.index0 }}">
+          <span class="stage-node" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+          </span>
+          <span class="stage-label">{{ stage.label }}</span>
+          <span class="stage-sub">{{ stage.sub }}</span>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="gallery">
+      {% for project in projects %}
+      <article class="pcard" data-project="{{ project.slug }}" data-scene="{{ project.scene }}" tabindex="0" role="button" aria-label="Open {{ project.title }} as a full-page 3D scene">
+        <div class="pcard-inner">
+          <div class="pcard-copy">
+            <p class="pcard-kick">{{ project.kicker }}</p>
+            <h3 class="pcard-title">{{ project.title }}</h3>
+            <p class="pcard-sub">{{ project.sub }}</p>
+            <div class="chips">
+              {% for chip in project.chips %}<span class="chip">{{ chip }}</span>{% endfor %}
+            </div>
+            <div class="pcard-links">
+              {% for link in project.links %}
+              <a href="{{ link.href }}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">{{ link.label }}</a>
+              {% endfor %}
+              <a href="{{ project_urls[project.slug] }}" class="pcard-page-link">Project page →</a>
+            </div>
+            <p class="pcard-desc">{{ project.description }}</p>
+            <span class="pcard-cue">Open 3D view
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg>
+            </span>
+          </div>
+          <div class="holo" data-scene="{{ project.mini }}" aria-hidden="true"></div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section reveal">
+  <div class="wrap">
+    <p class="eyebrow">{{ profile.skills.eyebrow }}</p>
+    <h2 class="sec-title spaced">{{ profile.skills.title }}</h2>
+
+    <div class="skills-grid">
+      {% for group in profile.skills.groups %}
+      <div class="card skill-card reveal" data-stagger="skills">
+        <h3>{{ group.title }}</h3>
+        <div class="chips">
+          {% for item in group.tags %}<span class="chip">{{ item }}</span>{% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education" class="section reveal">
+  <div class="wrap edu-grid">
+    <div>
+      <p class="eyebrow">{{ profile.education.eyebrow }}</p>
+      <h2 class="sec-title small">{{ profile.education.title }}</h2>
+      <div class="card edu-card">
+        <p class="edu-period">{{ profile.education.degree.period }}</p>
+        <h3>{{ profile.education.degree.title }}</h3>
+        <p class="edu-school">{{ profile.education.degree.school }}</p>
+        <p class="edu-course">{{ profile.education.degree.coursework }}</p>
+      </div>
+      <div class="edu-status">
+        <p class="edu-status-label">{{ profile.education.status.label }}</p>
+        <p>{{ profile.education.status.text }}</p>
+      </div>
+    </div>
+
+    <div>
+      <p class="eyebrow">{{ profile.education.certs_eyebrow }}</p>
+      <h2 class="sec-title small">{{ profile.education.certs_title }}</h2>
+      <ul class="certs">
+        {% for cert in profile.education.certs %}
+        <li class="card cert-card reveal" data-stagger="certs">
+          <span class="cert-tick" aria-hidden="true">✓</span>
+          <div>
+            <p class="cert-name">{{ cert.name }}</p>
+            <p class="cert-issuer">{{ cert.issuer }}</p>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section reveal">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">{{ profile.contact.eyebrow }}</p>
+      <h2 class="sec-title">{{ profile.contact.title }}</h2>
+      <p class="contact-note">{{ profile.contact.note }}</p>
+
+      <div class="contact-links">
+        {% for link in profile.contact.links %}
+        <a href="{{ link.href }}"{% if link.external %} target="_blank" rel="noopener"{% endif %}>
+          <span class="contact-glyph" aria-hidden="true">{{ link.glyph }}</span>
+          <span>{{ link.label }}</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+
+    <form id="contactForm" class="card contact-form" method="post" action="{{ contact_action }}" data-static="{{ 'true' if static_mode else 'false' }}" novalidate>
+      {% for field in profile.contact.form.fields %}
+      <div class="field">
+        <label for="{{ field.name }}">{{ field.label }}</label>
+        {% if field.type == 'textarea' %}
+        <textarea id="{{ field.name }}" name="{{ field.name }}" rows="{{ field.rows }}" required placeholder="{{ field.placeholder }}"></textarea>
+        {% else %}
+        <input id="{{ field.name }}" name="{{ field.name }}" type="{{ field.type }}" required placeholder="{{ field.placeholder }}" autocomplete="{{ field.autocomplete|default('off') }}">
+        {% endif %}
+      </div>
+      {% endfor %}
+      <button type="submit" class="btn btn-primary btn-block">{{ profile.contact.form.submit }}</button>
+      {% if static_mode %}<p class="form-hint">This page is static, so the button opens your email app with the message filled in.</p>{% endif %}
+      <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+{% endblock %}

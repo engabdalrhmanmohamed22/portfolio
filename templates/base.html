@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="{{ profile.meta.lang|default('en') }}" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}{{ profile.meta.title }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ profile.meta.description }}{% endblock %}">
+<meta name="theme-color" content="#11141C">
+<link rel="icon" href="{{ icon_href }}" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ asset_prefix }}css/style.css">
+<noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
+</head>
+<body>
+<div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="{{ home_href }}" class="brand">{{ profile.brand }}<span class="dot">.</span></a>
+
+    <nav class="nav-desk" aria-label="Sections">
+      {% for item in profile.nav %}
+      <a href="{{ home_href }}{{ item.href }}" data-section="{{ item.section }}">{{ item.label }}</a>
+      {% endfor %}
+    </nav>
+
+    <a href="{{ home_href }}{{ profile.nav_cta.href }}" class="btn btn-primary head-cta">{{ profile.nav_cta.label }}</a>
+
+    <button id="menuBtn" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg class="ico-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg class="ico-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu" hidden>
+    {% for item in profile.nav %}
+    <a href="{{ home_href }}{{ item.href }}">{{ item.label }}</a>
+    {% endfor %}
+    <a href="{{ home_href }}{{ profile.nav_cta.href }}" class="mobile-cta">{{ profile.nav_cta.label }}</a>
+  </div>
+</header>
+
+{% block content %}{% endblock %}
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <a href="#top" class="foot-top">{{ profile.footer.top_label }}</a>
+    <p class="foot-note">{{ profile.footer.note }}</p>
+  </div>
+</footer>
+
+{# ---------- full-page 3D scene ---------- #}
+<div id="projectStage" class="ps3" hidden role="dialog" aria-modal="true" aria-label="Project 3D scene">
+  <div class="ps3-bg" aria-hidden="true"></div>
+
+  <div class="ps3-top">
+    <div class="ps3-head-txt">
+      <p class="ps3-kick" id="ps3Kick"></p>
+      <h2 class="ps3-title" id="ps3Title"></h2>
+      <p class="ps3-sub" id="ps3Sub"></p>
+    </div>
+    <div class="ps3-tools">
+      <button type="button" class="ps3-btn" data-nodes-toggle aria-expanded="false" aria-controls="ps3Nodes" title="List every node" aria-label="List every node">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1.2" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.2" fill="currentColor" stroke="none"/></svg>
+      </button>
+      <button type="button" class="ps3-btn" data-close aria-label="Close project scene" title="Close (Esc)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="ps3-scenarios" id="ps3Scenarios" role="group" aria-label="Play a scenario"></div>
+
+  <div class="ps3-caption" id="ps3Caption" role="status" aria-live="polite">
+    <p id="ps3CaptionText"></p>
+    <div class="hud" id="ps3Hud" aria-label="Live numbers">
+      <div class="hud-cell"><b id="hudReq">0</b><span>requests</span></div>
+      <div class="hud-cell"><b id="hudBlocked">0%</b><span>blocked</span></div>
+      <div class="hud-cell"><b id="hudP95">0 ms</b><span>p95</span></div>
+      <div class="hud-cell"><b id="hudInst">0</b><span>instances</span></div>
+      <div class="hud-cell"><b id="hudCost">$0</b><span>per month</span></div>
+    </div>
+    <div class="timeline" id="ps3Timeline" aria-hidden="true"></div>
+    <div class="bar"><span id="ps3CaptionBar"></span></div>
+  </div>
+
+  <div class="ps3-quiz" id="ps3Quiz" hidden>
+    <div class="q-head">
+      <span class="q-count" id="ps3QuizCount"></span>
+      <span class="q-score" id="ps3QuizScore"></span>
+    </div>
+    <p class="q-text" id="ps3QuizText"></p>
+    <p class="q-hint" id="ps3QuizHint"></p>
+    <div class="q-verdict" id="ps3QuizVerdict" hidden>
+      <p class="q-label" id="ps3QuizLabel"></p>
+      <p class="q-why" id="ps3QuizWhy"></p>
+      <button type="button" class="q-next" id="ps3QuizNext">Next incident</button>
+    </div>
+  </div>
+
+  <div class="ps3-stage" id="ps3Stage">
+    <div class="ps3-scene" id="ps3Scene"></div>
+    <div class="ps3-legend" id="ps3Legend" role="group" aria-label="Isolate a flow"></div>
+
+    <aside class="ps3-nodes" id="ps3Nodes" hidden aria-label="All nodes in this scene">
+      <p class="ps3-nodes-title">Every node</p>
+      <div class="ps3-nodes-list" id="ps3NodesList"></div>
+    </aside>
+
+    <div class="ps3-zoom">
+      <button type="button" class="ps3-btn sm" data-zoom="in" aria-label="Zoom in" title="Zoom in (+)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+      <button type="button" class="ps3-btn sm" data-zoom="out" aria-label="Zoom out" title="Zoom out (-)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+      </button>
+      <button type="button" class="ps3-btn sm" data-zoom="fit" aria-label="Fit the whole architecture" title="Fit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5"/></svg>
+      </button>
+    </div>
+
+    <p class="ps3-hint" id="ps3Hint"></p>
+    <p class="visually-hidden" id="ps3Live" role="status" aria-live="polite"></p>
+
+    <aside class="ps3-sheet" id="ps3Sheet" aria-label="Node details">
+      <div class="ps3-sheet-scroll">
+        <div class="ps3-sheet-head">
+          <span class="ps3-sheet-ic" id="ps3SheetIc" aria-hidden="true"></span>
+          <div class="ps3-sheet-titles">
+            <p class="ps3-sheet-name" id="ps3SheetName"></p>
+            <p class="ps3-sheet-sub" id="ps3SheetSub"></p>
+          </div>
+          <button type="button" class="ps3-sheet-x" id="ps3SheetX" aria-label="Collapse this node">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <p class="ps3-sheet-d" id="ps3SheetD"></p>
+        <p class="ps3-sheet-label">Connects to</p>
+        <div class="ps3-links" id="ps3SheetLinks"></div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<script type="application/json" id="page-config">{{ page_config|tojson }}</script>
+{% if scene_json %}<script type="application/json" id="scene-data">{{ scene_json|safe }}</script>{% endif %}
+<script src="{{ asset_prefix }}js/scene3d.js"></script>
+<script src="{{ asset_prefix }}js/app.js"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

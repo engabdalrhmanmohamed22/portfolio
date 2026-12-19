@@ -1,0 +1,48 @@
+{
+  "order": ["hybrid", "web", "retail"],
+  "projects": {
+    "hybrid": {
+      "slug": "hybrid",
+      "scene": "hybrid",
+      "mini": "miniHybrid",
+      "kicker": "Solo build · team delivery",
+      "title": "Hybrid AWS Network with Transit Gateway and VPN",
+      "sub": "Built solo as the reference, then delivered with a four-person team",
+      "chips": ["Terraform", "Transit Gateway", "Site-to-Site VPN", "Client VPN", "PrivateLink", "Global Accelerator", "WAF", "Athena", "Incident Response"],
+      "links": [
+        { "label": "Solo build ↗", "href": "https://github.com/engabdalrhmanmohamed22/aws-hybrid-network-terraform" },
+        { "label": "Team repo ↗", "href": "https://github.com/engabdalrhmanmohamed22/Secure_AWS_Network_Architecture_Hybrid_Connectivity" }
+      ],
+      "description": "Solo reference build of the hub-and-spoke network, then delivered as a four-person team project: Transit Gateway, site-to-site IPsec VPN, Client VPN with mutual TLS, PrivateLink endpoints, Global Accelerator and WAF, with Athena over the flow logs and an incident-response runbook. The team repo carries the merged per-author modules and the console evidence for every layer.",
+      "flows_note": "Four flows run through this build: client traffic in over Client VPN, on-premises traffic over the IPsec tunnel, public entry through Route 53 and WAF, and flow logs landing in Athena."
+    },
+    "web": {
+      "slug": "web",
+      "scene": "web",
+      "mini": "miniWeb",
+      "kicker": "Training project · Security",
+      "title": "Secure AWS Web Platform",
+      "sub": "Defense-in-depth architecture and automated remediation",
+      "chips": ["Terraform", "VPC Endpoints", "Systems Manager", "CloudFront / ALB", "RDS MySQL", "EFS", "NACLs", "CloudTrail", "Lambda / EventBridge", "AWS Backup"],
+      "links": [
+        { "label": "Repo ↗", "href": "https://github.com/engabdalrhmanmohamed22/depi-aws-security-mini-project-1" }
+      ],
+      "description": "Two-AZ VPC with public and private subnets, tiered security groups, NACLs and VPC endpoints instead of a NAT gateway, and no SSH keys anywhere: servers are reached only through SSM. CloudFront in front of the ALB behind a secret origin header, CloudTrail, flow logs, a Lambda that revokes open SSH/RDP rules and Vault Lock backups, each with a test recorded in the repo.",
+      "flows_note": "Three flows: the user request down to RDS, the remediation loop from CloudTrail through EventBridge and Lambda back to the load balancer, and the backup path to S3."
+    },
+    "retail": {
+      "slug": "retail",
+      "scene": "retail",
+      "mini": "miniRetail",
+      "kicker": "Capstone · Migration and CI/CD",
+      "title": "Three-Tier AWS Migration",
+      "sub": "RetailEdge Inc. three-tier target, built in Terraform",
+      "chips": ["Terraform", "ALB", "Auto Scaling", "RDS MySQL", "ElastiCache Redis", "GitHub Actions / OIDC", "Manual approval", "Rollback"],
+      "links": [
+        { "label": "Repo ↗", "href": "https://github.com/engabdalrhmanmohamed22/retailedge-aws-migration" }
+      ],
+      "description": "Three-tier stack in Terraform: VPC, ALB, Auto Scaling EC2, RDS MySQL and ElastiCache Redis, plus a nightly Lambda dump of the database to S3. GitHub Actions pipeline with test, build and a manually approved deploy stage over OIDC. Deployed and validated on a live AWS account, then torn down, with the TCO projecting about 97% below the on-premises baseline.",
+      "flows_note": "Three flows: the user request through CloudFront and the ALB to RDS, DMS replication from the legacy on-premises database, and the nightly dump to S3."
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+
+{% block title %}{{ project.title }} — {{ profile.meta.title.split('—')[0].strip() }}{% endblock %}
+{% block description %}{{ project.sub }}. {{ project.description[:150] }}{% endblock %}
+
+{% block content %}
+<section class="project-head">
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="{{ home_href }}#projects">← All projects</a>
+    </nav>
+
+    <p class="eyebrow">{{ project.kicker }}</p>
+    <h1 class="project-title">{{ project.title }}</h1>
+    <p class="project-sub">{{ project.sub }}</p>
+
+    <div class="chips">
+      {% for chip in project.chips %}<span class="chip">{{ chip }}</span>{% endfor %}
+    </div>
+
+    <div class="project-actions">
+      <button type="button" class="btn btn-primary" id="openSceneBtn" data-scene="{{ scene.id }}">Open full-screen 3D</button>
+      {% for link in project.links %}
+      <a href="{{ link.href }}" target="_blank" rel="noopener" class="btn btn-ghost">{{ link.label }}</a>
+      {% endfor %}
+    </div>
+
+    <p class="project-desc">{{ project.description }}</p>
+  </div>
+</section>
+
+<section class="project-scene-section">
+  <div class="wrap">
+    <div class="scene-modes" id="pageModes" role="group" aria-label="Play this architecture"></div>
+
+    <div class="page-quiz" id="pageQuiz" hidden>
+      <div class="q-head">
+        <span class="q-count" id="pageQuizCount"></span>
+        <span class="q-score" id="pageQuizScore"></span>
+      </div>
+      <p class="q-text" id="pageQuizText"></p>
+      <p class="q-hint" id="pageQuizHint"></p>
+      <div class="q-verdict" id="pageQuizVerdict" hidden>
+        <p class="q-label" id="pageQuizLabel"></p>
+        <p class="q-why" id="pageQuizWhy"></p>
+        <button type="button" class="q-next" id="pageQuizNext">Next incident</button>
+      </div>
+    </div>
+
+    <div class="scene-frame scene-frame-tall" data-scene-frame="{{ scene.id }}">
+      <span class="scene-badge"><i aria-hidden="true"></i>{{ scene.kicker }}</span>
+      <span class="scene-hint">
+        <span class="h-desk">drag to orbit · click a node to open it full screen</span>
+        <span class="h-mob">drag to orbit · tap a node to open it full screen</span>
+      </span>
+      <div class="scene-host scene-host-tall" id="projectScene" data-scene="{{ scene.id }}" aria-label="{{ scene.title }}"></div>
+    </div>
+
+    <div class="scene-legend">
+      {% for flow in scene.flows %}
+      {% if flow.label %}
+      <span class="legend-item"><span class="legend-dot" style="background: {{ flow.c }}" aria-hidden="true"></span>{{ flow.label }}</span>
+      {% endif %}
+      {% endfor %}
+    </div>
+
+    <p class="flows-note">{{ project.flows_note }}</p>
+  </div>
+</section>
+
+<section class="section node-section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Every node</p>
+        <h2 class="sec-title small">What each piece does here</h2>
+      </div>
+      <p class="sec-note">{{ scene.nodes|rejectattr('hidden')|list|length }} nodes in this build. Pick one to open it in the 3D scene.</p>
+    </div>
+
+    <div class="node-list">
+      {% for node in scene.nodes if not node.hidden %}
+      <button type="button" class="node-item" data-node="{{ node.id }}" data-scene="{{ scene.id }}">
+        <span class="node-dot" style="background: {{ node.c }}" aria-hidden="true"></span>
+        <span class="node-text">
+          <span class="node-name">{{ node.t }}{% if node.s %}<em>{{ node.s }}</em>{% endif %}</span>
+          <span class="node-detail">{{ node.detail }}</span>
+        </span>
+      </button>
+      {% endfor %}
+    </div>
+
+    <div class="project-next">
+      <p class="eyebrow">Next</p>
+      <div class="next-list">
+        {% for other in others %}
+        <a href="{{ project_urls[other.slug] }}" class="next-card card">
+          <span class="next-kick">{{ other.kicker }}</span>
+          <span class="next-title">{{ other.title }}</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  window.__PROJECT_SLUG__ = {{ project.slug|tojson }};
+</script>
+{% endblock %}

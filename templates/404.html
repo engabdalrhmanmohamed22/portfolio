@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}Not found — {{ profile.brand }}{% endblock %}
+
+{% block content %}
+<section class="notfound">
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow">404</p>
+    <h1 class="project-title">That page is not here</h1>
+    <p class="project-sub">The link may be old, or the project may have been renamed.</p>
+    <div class="project-actions">
+      <a href="{{ home_href }}" class="btn btn-primary">Back to the portfolio</a>
+      <a href="{{ home_href }}#projects" class="btn btn-ghost">See the projects</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

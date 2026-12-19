@@ -1,0 +1,3530 @@
+{
+  "version": 1,
+  "icons": {
+    "client": "<path d=\"M5 6.5h14v9H5z\"/><path d=\"M9.6 19.2h4.8\"/><path d=\"M12 15.5v3.7\"/>",
+    "globe": "<circle cx=\"12\" cy=\"12\" r=\"7.7\"/><path d=\"M4.4 12h15.2\"/><path d=\"M12 4.3c2.5 2.4 3.8 5.1 3.8 7.7s-1.3 5.3-3.8 7.7c-2.5-2.4-3.8-5.1-3.8-7.7S9.5 6.7 12 4.3z\"/>",
+    "alb": "<circle cx=\"5.4\" cy=\"12\" r=\"1.7\"/><circle cx=\"16.6\" cy=\"6.6\" r=\"1.8\"/><circle cx=\"16.6\" cy=\"17.4\" r=\"1.8\"/><path d=\"M7.1 12h3.1\"/><path d=\"M10.2 11.2l4.6-3.4\"/><path d=\"M10.2 12.8l4.6 3.4\"/>",
+    "ec2": "<path d=\"M6 5.6h12v4.5H6z\"/><path d=\"M6 13.9h12v4.5H6z\"/><path d=\"M8.4 7.85h3\"/><path d=\"M8.4 16.15h3\"/>",
+    "db": "<path d=\"M12 4.5c3.4 0 6 1 6 2.3s-2.6 2.3-6 2.3-6-1-6-2.3S8.6 4.5 12 4.5z\"/><path d=\"M6 6.8v10.4c0 1.3 2.6 2.3 6 2.3s6-1 6-2.3V6.8\"/>",
+    "s3": "<path d=\"M6.4 7.2h11.2l-1.5 11.3a1.5 1.5 0 01-1.5 1.3H9.4a1.5 1.5 0 01-1.5-1.3L6.4 7.2z\"/><path d=\"M4.8 7.2h14.4\"/><path d=\"M9.4 10.6v5.6\"/><path d=\"M14.6 10.6v5.6\"/>",
+    "hub": "<circle cx=\"12\" cy=\"12\" r=\"2.5\"/><path d=\"M12 9.5V5.2\"/><path d=\"M12 14.5v4.3\"/><path d=\"M9.5 12H5.2\"/><path d=\"M14.5 12h4.3\"/><circle cx=\"12\" cy=\"4.4\" r=\"1.2\"/><circle cx=\"12\" cy=\"19.6\" r=\"1.2\"/><circle cx=\"4.4\" cy=\"12\" r=\"1.2\"/><circle cx=\"19.6\" cy=\"12\" r=\"1.2\"/>",
+    "lock": "<path d=\"M6.6 11.4h10.8a1 1 0 011 1v6a1 1 0 01-1 1H6.6a1 1 0 01-1-1v-6a1 1 0 011-1z\"/><path d=\"M9 11.4V8.8a3 3 0 016 0v2.6\"/><circle cx=\"12\" cy=\"15.4\" r=\"1.15\"/>",
+    "office": "<path d=\"M6 19.4V6.4h7.2v13\"/><path d=\"M13.2 11.2h4.8v8.2\"/><path d=\"M8.4 9.2h2.6\"/><path d=\"M8.4 12.4h2.6\"/><path d=\"M8.4 15.6h2.6\"/>",
+    "link": "<path d=\"M9.6 14.4l-1.9 1.9a3.4 3.4 0 01-4.8-4.8l2.8-2.8a3.4 3.4 0 014.8 0\"/><path d=\"M14.4 9.6l1.9-1.9a3.4 3.4 0 014.8 4.8l-2.8 2.8a3.4 3.4 0 01-4.8 0\"/>",
+    "shield": "<path d=\"M12 4.2l6.4 2.3v5.1c0 3.6-2.6 6.5-6.4 7.9-3.8-1.4-6.4-4.3-6.4-7.9V6.5L12 4.2z\"/><path d=\"M9.4 11.9l1.9 1.9 3.6-3.7\"/>",
+    "r53": "<path d=\"M6 18.6v-7h8.6a3 3 0 003-3V6.4\"/><path d=\"M15.2 8.8l3-2.9 3 2.9\"/><circle cx=\"6\" cy=\"19.2\" r=\"1.2\"/>",
+    "efs": "<path d=\"M4.9 8.4a1.4 1.4 0 011.4-1.4h3.3l1.8 2.2h6.3a1.4 1.4 0 011.4 1.4v7a1.4 1.4 0 01-1.4 1.4H6.3a1.4 1.4 0 01-1.4-1.4V8.4z\"/>",
+    "trail": "<path d=\"M7 4.8h7l4 4v10.4a1 1 0 01-1 1H7a1 1 0 01-1-1V5.8a1 1 0 011-1z\"/><path d=\"M14 4.8v4.2h4\"/><path d=\"M9 12.6h6\"/><path d=\"M9 15.8h4\"/>",
+    "bolt": "<path d=\"M13.6 4.9l-6 8h3.5l-1.7 6.2 6.2-8.2h-3.6l1.6-6z\"/>",
+    "lambda": "<path d=\"M7.4 18.6l5.7-13.2h3.5\"/><path d=\"M9.6 12.6l6.8 6\"/>",
+    "cache": "<path d=\"M12 4.6c3.3 0 6 1 6 2.3s-2.7 2.3-6 2.3-6-1-6-2.3 2.7-2.3 6-2.3z\"/><path d=\"M6 6.9v10.2c0 1.3 2.7 2.3 6 2.3s6-1 6-2.3V6.9\"/><path d=\"M6 12c0 1.3 2.7 2.3 6 2.3s6-1 6-2.3\"/>",
+    "dms": "<path d=\"M5.2 7.4h4.6v3.3H5.2z\"/><path d=\"M5.2 13.3h4.6v3.3H5.2z\"/><path d=\"M11.4 12h6.6\"/><path d=\"M15.6 9.4l2.9 2.6-2.9 2.6\"/>",
+    "key": "<circle cx=\"8.4\" cy=\"8.4\" r=\"3.4\"/><path d=\"M10.9 10.9l7 7\"/><path d=\"M15.3 15.3l-1.9 1.9\"/><path d=\"M17.7 17.7l-1.9 1.9\"/>",
+    "search": "<circle cx=\"11\" cy=\"11\" r=\"6.2\"/><path d=\"M15.6 15.6L20 20\"/>"
+  },
+  "order": [
+    "hub",
+    "hybrid",
+    "web",
+    "retail"
+  ],
+  "scenes": {
+    "hub": {
+      "id": "hub",
+      "slug": "architecture",
+      "kind": "overview",
+      "project": null,
+      "kicker": "Live request flow",
+      "title": "Client request through the edge to the app tier",
+      "sub": "CloudFront and WAF, the load balancer, two EC2 web servers and RDS, with S3 at the edge and a Transit Gateway plus Site-to-Site VPN back to on-premises",
+      "view": {
+        "cx": 572,
+        "cy": 462,
+        "w": 1120,
+        "h": 600
+      },
+      "w": 1240,
+      "h": 760,
+      "nodes": [
+        {
+          "id": "client",
+          "t": "Client",
+          "s": "browser · HTTPS",
+          "c": "#3D4759",
+          "g": "client",
+          "x": 110,
+          "y": 340,
+          "z": 60,
+          "detail": "The browser on HTTPS: the start of the request path. It never talks to the app tier directly."
+        },
+        {
+          "id": "cf",
+          "t": "CloudFront + WAF",
+          "s": "TLS · edge cache",
+          "c": "#8C4FFF",
+          "g": "globe",
+          "x": 330,
+          "y": 340,
+          "z": 120,
+          "detail": "CloudFront terminates TLS at the edge and WAF filters the request before it reaches the load balancer."
+        },
+        {
+          "id": "alb",
+          "t": "ALB",
+          "s": "HTTPS listener",
+          "c": "#8C4FFF",
+          "g": "alb",
+          "x": 570,
+          "y": 340,
+          "z": 40,
+          "detail": "Public Application Load Balancer and the single entry into the private app tier."
+        },
+        {
+          "id": "w1",
+          "t": "EC2 · web-1",
+          "s": "app tier",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 810,
+          "y": 250,
+          "z": 0,
+          "detail": "First of the two EC2 web servers behind the load balancer, in the private subnet."
+        },
+        {
+          "id": "w2",
+          "t": "EC2 · web-2",
+          "s": "app tier",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 810,
+          "y": 440,
+          "z": 0,
+          "detail": "Second EC2 web server, same tier as web-1, so the app tier survives one instance failing."
+        },
+        {
+          "id": "rds",
+          "t": "RDS MySQL",
+          "s": "private subnet",
+          "c": "#C925D1",
+          "g": "db",
+          "x": 1040,
+          "y": 340,
+          "z": -70,
+          "detail": "Managed MySQL in a private subnet: the last hop of the request path."
+        },
+        {
+          "id": "s3",
+          "t": "S3",
+          "s": "assets · DB dumps",
+          "c": "#7AA116",
+          "g": "s3",
+          "x": 330,
+          "y": 560,
+          "z": -20,
+          "detail": "Object storage at the edge for assets, and the target for database dumps."
+        },
+        {
+          "id": "tgw",
+          "t": "Transit Gateway",
+          "s": "hub routing",
+          "c": "#8C4FFF",
+          "g": "hub",
+          "x": 620,
+          "y": 600,
+          "z": -110,
+          "detail": "Transit Gateway, the hub that carries traffic between the VPC and the on-premises network."
+        },
+        {
+          "id": "vpn",
+          "t": "Site-to-Site VPN",
+          "s": "IPsec to on-prem",
+          "c": "#DD344C",
+          "g": "lock",
+          "x": 620,
+          "y": 706,
+          "z": -140,
+          "detail": "Site-to-Site VPN over IPsec back to the on-premises network."
+        }
+      ],
+      "zones": [
+        {
+          "x": 250,
+          "y": 268,
+          "w": 170,
+          "h": 150,
+          "z": -30,
+          "l": "EDGE"
+        },
+        {
+          "x": 470,
+          "y": 190,
+          "w": 670,
+          "h": 300,
+          "z": -80,
+          "l": "VPC 10.0.0.0/16"
+        },
+        {
+          "x": 492,
+          "y": 238,
+          "w": 170,
+          "h": 205,
+          "z": -50,
+          "l": "PUBLIC"
+        },
+        {
+          "x": 722,
+          "y": 205,
+          "w": 400,
+          "h": 272,
+          "z": -50,
+          "l": "PRIVATE",
+          "la": "tr"
+        },
+        {
+          "x": 738,
+          "y": 222,
+          "w": 150,
+          "h": 250,
+          "z": -20,
+          "l": "AUTO SCALING"
+        }
+      ],
+      "edges": [
+        {
+          "a": "client",
+          "b": "cf",
+          "f": "req"
+        },
+        {
+          "a": "cf",
+          "b": "alb",
+          "f": "req"
+        },
+        {
+          "a": "alb",
+          "b": "w1",
+          "f": "req"
+        },
+        {
+          "a": "alb",
+          "b": "w2",
+          "f": "req"
+        },
+        {
+          "a": "w1",
+          "b": "rds",
+          "f": "req"
+        },
+        {
+          "a": "w2",
+          "b": "rds",
+          "f": "req"
+        },
+        {
+          "a": "cf",
+          "b": "s3",
+          "f": "data",
+          "curve": 0.35
+        },
+        {
+          "p": [
+            [
+              620,
+              490,
+              -80
+            ],
+            [
+              620,
+              600,
+              -110
+            ]
+          ],
+          "dash": true,
+          "f": "hyb"
+        },
+        {
+          "a": "tgw",
+          "b": "vpn",
+          "dash": true,
+          "f": "hyb"
+        }
+      ],
+      "flows": [
+        {
+          "id": "req",
+          "label": "request path",
+          "c": "#CBA36B",
+          "speed": 210,
+          "path": [
+            "client",
+            "cf",
+            "alb",
+            "w1",
+            "rds"
+          ]
+        },
+        {
+          "id": "data",
+          "label": "asset + backup",
+          "c": "#7AA116",
+          "speed": 150,
+          "path": [
+            "cf",
+            "s3"
+          ]
+        },
+        {
+          "id": "hyb",
+          "label": "hybrid link",
+          "c": "#DD344C",
+          "speed": 150,
+          "path": [
+            "vpn",
+            "tgw",
+            [
+              620,
+              490,
+              -80
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        "Client",
+        "CloudFront + WAF",
+        "ALB",
+        "EC2 web-1",
+        "RDS"
+      ],
+      "mini": "miniHub",
+      "scenarios": [
+        {
+          "id": "normal",
+          "label": "Normal request flow",
+          "summary": "One request, end to end",
+          "duration": 9800,
+          "steps": [
+            {
+              "t": 0,
+              "say": "A browser request lands on CloudFront, which terminates TLS and caches what it can.",
+              "nodes": {
+                "cf": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "cf",
+              "hud": {
+                "rps": 40,
+                "blocked": 0,
+                "p95": 130,
+                "instances": 2,
+                "cost": 410
+              }
+            },
+            {
+              "t": 2200,
+              "say": "WAF lets it through to the ALB, and the load balancer picks a healthy web server.",
+              "nodes": {
+                "cf": {
+                  "state": "ok"
+                },
+                "alb": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "cf",
+              "hud": {
+                "rps": 40,
+                "blocked": 0.002,
+                "p95": 135,
+                "instances": 2,
+                "cost": 410
+              }
+            },
+            {
+              "t": 4600,
+              "say": "The app tier reads from RDS, while S3 serves the static assets from the edge.",
+              "nodes": {
+                "w1": {
+                  "state": "hot"
+                },
+                "rds": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "req",
+                "data"
+              ],
+              "focus": "w1",
+              "hud": {
+                "rps": 42,
+                "blocked": 0.002,
+                "p95": 145,
+                "instances": 2,
+                "cost": 410
+              }
+            },
+            {
+              "t": 7000,
+              "say": "The database dump lands in S3 and the hybrid link back to on-premises stays up.",
+              "nodes": {
+                "s3": {
+                  "state": "ok"
+                },
+                "tgw": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "data",
+                "hyb"
+              ],
+              "focus": "s3",
+              "hud": {
+                "rps": 42,
+                "blocked": 0.002,
+                "p95": 145,
+                "instances": 2,
+                "cost": 430
+              }
+            }
+          ]
+        }
+      ],
+      "layout": {
+        "type": "sphere",
+        "spread": 0.96
+      }
+    },
+    "hybrid": {
+      "id": "hybrid",
+      "slug": "hybrid",
+      "kind": "project",
+      "project": "hybrid",
+      "kicker": "Solo build · team delivery",
+      "title": "Hybrid AWS Network with Transit Gateway and VPN",
+      "sub": "Built solo as the reference, then delivered with a four-person team",
+      "view": {
+        "cx": 610,
+        "cy": 440,
+        "w": 1140,
+        "h": 600
+      },
+      "w": 1240,
+      "h": 800,
+      "nodes": [
+        {
+          "id": "r53",
+          "t": "Route 53",
+          "s": "DNS",
+          "c": "#8C4FFF",
+          "g": "r53",
+          "x": 900,
+          "y": 110,
+          "z": 70,
+          "detail": "DNS entry for the public edge. The name resolves to the WAF-protected front door, so the address survives a change at the edge."
+        },
+        {
+          "id": "waf",
+          "t": "WAF",
+          "s": "edge",
+          "c": "#DD344C",
+          "g": "shield",
+          "x": 1080,
+          "y": 110,
+          "z": 110,
+          "detail": "Web application firewall on the public entry, in front of the workload. Shipped with the team build next to Global Accelerator."
+        },
+        {
+          "id": "cvpn",
+          "t": "Client VPN",
+          "s": "mutual TLS",
+          "c": "#DD344C",
+          "g": "lock",
+          "x": 170,
+          "y": 470,
+          "z": 40,
+          "detail": "Remote-access VPN with mutual TLS: every client presents a certificate before it gets a route into the network."
+        },
+        {
+          "id": "onprem",
+          "t": "On-prem office",
+          "s": "simulated",
+          "c": "#3D4759",
+          "g": "office",
+          "x": 170,
+          "y": 640,
+          "z": -10,
+          "detail": "The simulated on-premises office at the far end of the tunnel, standing in for a customer data centre."
+        },
+        {
+          "id": "s2s",
+          "t": "Site-to-Site VPN",
+          "s": "IPsec",
+          "c": "#DD344C",
+          "g": "lock",
+          "x": 420,
+          "y": 640,
+          "z": 20,
+          "detail": "IPsec tunnel from on-premises into the Transit Gateway. One of the two hybrid paths in this build."
+        },
+        {
+          "id": "tgw",
+          "t": "Transit Gateway",
+          "s": "hub routing",
+          "c": "#8C4FFF",
+          "g": "hub",
+          "x": 650,
+          "y": 430,
+          "z": -20,
+          "detail": "The hub. Client VPN, the IPsec tunnel and both spoke VPCs attach here, so routing is one table instead of a mesh of peerings."
+        },
+        {
+          "id": "pl",
+          "t": "PrivateLink",
+          "s": "endpoint",
+          "c": "#8C4FFF",
+          "g": "link",
+          "x": 900,
+          "y": 300,
+          "z": 30,
+          "detail": "PrivateLink endpoints keep service traffic on the AWS network instead of crossing the public internet."
+        },
+        {
+          "id": "ec2",
+          "t": "EC2",
+          "s": "workload",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 1070,
+          "y": 300,
+          "z": 0,
+          "detail": "Workload in spoke VPC A, reached from the hub through the PrivateLink endpoint."
+        },
+        {
+          "id": "ec2b",
+          "t": "EC2",
+          "s": "spoke B",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 1000,
+          "y": 600,
+          "z": 0,
+          "detail": "Second workload, in spoke VPC B, reached over the hub on the hybrid path."
+        },
+        {
+          "id": "athena",
+          "t": "Athena",
+          "s": "flow logs",
+          "c": "#E7157B",
+          "g": "search",
+          "x": 650,
+          "y": 720,
+          "z": -60,
+          "detail": "Athena over the flow logs, with the incident-response runbook sitting on the same data."
+        },
+        {
+          "id": "ec2c",
+          "t": "EC2 · api-2",
+          "s": "second workload",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 1150,
+          "y": 430,
+          "z": 0,
+          "detail": "The second workload instance the pipeline brings up: it registers behind PrivateLink and takes part of the client traffic.",
+          "hidden": true
+        }
+      ],
+      "zones": [
+        {
+          "x": 790,
+          "y": 230,
+          "w": 360,
+          "h": 170,
+          "z": -40,
+          "l": "SPOKE VPC A",
+          "la": "tr"
+        },
+        {
+          "x": 860,
+          "y": 520,
+          "w": 290,
+          "h": 180,
+          "z": -40,
+          "l": "SPOKE VPC B",
+          "la": "tr"
+        },
+        {
+          "x": 70,
+          "y": 560,
+          "w": 250,
+          "h": 150,
+          "z": -40,
+          "l": "ON-PREMISES"
+        },
+        {
+          "x": 830,
+          "y": 60,
+          "w": 340,
+          "h": 110,
+          "z": -20,
+          "l": "EDGE",
+          "la": "tr"
+        }
+      ],
+      "edges": [
+        {
+          "a": "r53",
+          "b": "waf",
+          "f": "edge"
+        },
+        {
+          "a": "waf",
+          "b": "ec2",
+          "f": "edge"
+        },
+        {
+          "a": "cvpn",
+          "b": "tgw",
+          "f": "user"
+        },
+        {
+          "a": "onprem",
+          "b": "s2s",
+          "f": "hyb",
+          "dash": true
+        },
+        {
+          "a": "s2s",
+          "b": "tgw",
+          "f": "hyb",
+          "dash": true
+        },
+        {
+          "a": "tgw",
+          "b": "pl",
+          "f": "user"
+        },
+        {
+          "a": "pl",
+          "b": "ec2",
+          "f": "user"
+        },
+        {
+          "a": "tgw",
+          "b": "ec2b",
+          "f": "hyb"
+        },
+        {
+          "a": "tgw",
+          "b": "athena",
+          "f": "logs",
+          "dash": true
+        },
+        {
+          "a": "pl",
+          "b": "ec2c",
+          "f": "user2",
+          "hidden": true
+        }
+      ],
+      "flows": [
+        {
+          "id": "user",
+          "label": "client traffic",
+          "c": "#CBA36B",
+          "speed": 220,
+          "path": [
+            "cvpn",
+            "tgw",
+            "pl",
+            "ec2"
+          ]
+        },
+        {
+          "id": "hyb",
+          "label": "on-prem over IPsec",
+          "c": "#7AA116",
+          "speed": 180,
+          "path": [
+            "onprem",
+            "s2s",
+            "tgw",
+            "ec2b"
+          ]
+        },
+        {
+          "id": "edge",
+          "label": "public entry",
+          "c": "#8C4FFF",
+          "speed": 170,
+          "path": [
+            "r53",
+            "waf",
+            "ec2"
+          ]
+        },
+        {
+          "id": "logs",
+          "label": "flow logs",
+          "c": "#E7157B",
+          "speed": 120,
+          "path": [
+            "tgw",
+            "athena"
+          ]
+        },
+        {
+          "id": "user2",
+          "c": "#CBA36B",
+          "speed": 210,
+          "path": [
+            "cvpn",
+            "tgw",
+            "pl",
+            "ec2c"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        "Client VPN",
+        "Transit Gateway",
+        "PrivateLink",
+        "EC2"
+      ],
+      "mini": "miniHybrid",
+      "scenarios": [
+        {
+          "id": "normal",
+          "label": "Normal traffic",
+          "summary": "Remote engineers and the office, both through the hub",
+          "duration": 10400,
+          "steps": [
+            {
+              "t": 0,
+              "say": "Remote engineers connect over Client VPN. Mutual TLS means every client shows a certificate before it gets a route.",
+              "nodes": {
+                "cvpn": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "user"
+              ],
+              "focus": "cvpn",
+              "hud": {
+                "rps": 120,
+                "blocked": 0,
+                "p95": 180,
+                "instances": 2,
+                "cost": 520
+              }
+            },
+            {
+              "t": 2400,
+              "say": "Transit Gateway hands them to the PrivateLink endpoint, so the traffic never leaves the AWS network.",
+              "nodes": {
+                "tgw": {
+                  "state": "hot"
+                },
+                "pl": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "user"
+              ],
+              "focus": "tgw",
+              "hud": {
+                "rps": 120,
+                "blocked": 0,
+                "p95": 175,
+                "instances": 2,
+                "cost": 520
+              }
+            },
+            {
+              "t": 5000,
+              "say": "The on-premises office reaches spoke B over the IPsec tunnel, on the same hub.",
+              "nodes": {
+                "s2s": {
+                  "state": "ok"
+                },
+                "ec2b": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "user",
+                "hyb"
+              ],
+              "focus": "s2s",
+              "hud": {
+                "rps": 130,
+                "blocked": 0,
+                "p95": 185,
+                "instances": 2,
+                "cost": 545
+              }
+            },
+            {
+              "t": 7600,
+              "say": "Flow logs roll into Athena, where the incident-response runbook reads them.",
+              "nodes": {
+                "athena": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "user",
+                "hyb",
+                "logs"
+              ],
+              "focus": "athena",
+              "hud": {
+                "rps": 130,
+                "blocked": 0,
+                "p95": 185,
+                "instances": 2,
+                "cost": 560
+              }
+            }
+          ]
+        },
+        {
+          "id": "attack",
+          "label": "Credential attack at the edge",
+          "summary": "A scanner tries the public name, then Client VPN",
+          "duration": 10400,
+          "steps": [
+            {
+              "t": 0,
+              "say": "A scanner finds the public name and starts walking the edge.",
+              "nodes": {
+                "r53": {
+                  "state": "warn"
+                }
+              },
+              "flows": [
+                "edge"
+              ],
+              "focus": "r53",
+              "hud": {
+                "rps": 900,
+                "blocked": 0.12,
+                "p95": 620,
+                "instances": 2,
+                "cost": 520
+              }
+            },
+            {
+              "t": 2200,
+              "say": "WAF matches the pattern and blocks the source range before it reaches a workload.",
+              "nodes": {
+                "waf": {
+                  "state": "block"
+                },
+                "r53": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "edge"
+              ],
+              "focus": "waf",
+              "hud": {
+                "rps": 900,
+                "blocked": 0.71,
+                "p95": 210,
+                "instances": 2,
+                "cost": 520
+              },
+              "blockAt": "waf"
+            },
+            {
+              "t": 5000,
+              "say": "The same attempt on Client VPN gets nowhere: no client certificate, no route into the network.",
+              "nodes": {
+                "cvpn": {
+                  "state": "block"
+                },
+                "waf": {
+                  "state": "block"
+                }
+              },
+              "focus": "cvpn",
+              "hud": {
+                "rps": 900,
+                "blocked": 0.71,
+                "p95": 200,
+                "instances": 2,
+                "cost": 520
+              },
+              "flows": [
+                "edge",
+                "user"
+              ],
+              "blockAt": {
+                "edge": "waf",
+                "user": "cvpn"
+              }
+            },
+            {
+              "t": 7600,
+              "say": "The spoke workloads never saw the traffic, and Athena has the whole attempt in the flow logs.",
+              "nodes": {
+                "ec2": {
+                  "state": "ok"
+                },
+                "athena": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "logs"
+              ],
+              "focus": "ec2",
+              "hud": {
+                "rps": 900,
+                "blocked": 0.68,
+                "p95": 195,
+                "instances": 2,
+                "cost": 560
+              }
+            }
+          ]
+        },
+        {
+          "id": "spike",
+          "label": "Branch bulk transfer",
+          "summary": "The office pushes a nightly transfer through the tunnel",
+          "duration": 10600,
+          "steps": [
+            {
+              "t": 0,
+              "say": "The office starts a large nightly transfer over the Site-to-Site tunnel.",
+              "nodes": {
+                "onprem": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "hyb"
+              ],
+              "focus": "onprem",
+              "hud": {
+                "rps": 240,
+                "blocked": 0,
+                "p95": 220,
+                "instances": 2,
+                "cost": 520
+              }
+            },
+            {
+              "t": 2400,
+              "say": "It lands on the hub, where one routing table replaces a mesh of peerings.",
+              "nodes": {
+                "s2s": {
+                  "state": "hot"
+                },
+                "tgw": {
+                  "state": "warn"
+                }
+              },
+              "flows": [
+                "hyb"
+              ],
+              "focus": "s2s",
+              "hud": {
+                "rps": 620,
+                "blocked": 0,
+                "p95": 340,
+                "instances": 3,
+                "cost": 585
+              }
+            },
+            {
+              "t": 5200,
+              "say": "Spoke B absorbs the load while client traffic keeps its own path through PrivateLink.",
+              "nodes": {
+                "ec2b": {
+                  "state": "warn"
+                },
+                "pl": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "hyb",
+                "user"
+              ],
+              "focus": "ec2b",
+              "hud": {
+                "rps": 620,
+                "blocked": 0,
+                "p95": 310,
+                "instances": 3,
+                "cost": 610
+              }
+            },
+            {
+              "t": 7800,
+              "say": "Flow logs grow fastest of all, which is exactly what Athena is there for.",
+              "nodes": {
+                "athena": {
+                  "state": "hot"
+                },
+                "tgw": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "hyb",
+                "logs"
+              ],
+              "focus": "athena",
+              "hud": {
+                "rps": 620,
+                "blocked": 0,
+                "p95": 300,
+                "instances": 3,
+                "cost": 640
+              }
+            }
+          ]
+        },
+        {
+          "id": "failover",
+          "label": "Tunnel down",
+          "summary": "The IPsec link drops; who notices",
+          "duration": 11000,
+          "steps": [
+            {
+              "t": 0,
+              "say": "The IPsec tunnel drops and the office loses its path into the hub.",
+              "nodes": {
+                "s2s": {
+                  "state": "fail"
+                },
+                "onprem": {
+                  "state": "crit"
+                }
+              },
+              "flows": [
+                "hyb"
+              ],
+              "focus": "s2s",
+              "hud": {
+                "rps": 140,
+                "blocked": 0,
+                "p95": 190,
+                "instances": 2,
+                "cost": 520
+              }
+            },
+            {
+              "t": 2800,
+              "say": "Remote engineers are unaffected: Client VPN terminates on the hub, not on that tunnel.",
+              "nodes": {
+                "cvpn": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "user"
+              ],
+              "focus": "cvpn",
+              "hud": {
+                "rps": 140,
+                "blocked": 0,
+                "p95": 190,
+                "instances": 2,
+                "cost": 520
+              }
+            },
+            {
+              "t": 5600,
+              "say": "Spoke-to-spoke routing still works, because every attachment meets at Transit Gateway.",
+              "nodes": {
+                "tgw": {
+                  "state": "warn"
+                },
+                "ec2b": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "user"
+              ],
+              "focus": "tgw",
+              "hud": {
+                "rps": 140,
+                "blocked": 0,
+                "p95": 200,
+                "instances": 2,
+                "cost": 520
+              }
+            },
+            {
+              "t": 8200,
+              "say": "First check in the runbook: tunnel state in the flow logs, queried from Athena.",
+              "nodes": {
+                "athena": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "logs"
+              ],
+              "focus": "athena",
+              "hud": {
+                "rps": 140,
+                "blocked": 0,
+                "p95": 205,
+                "instances": 2,
+                "cost": 545
+              }
+            }
+          ]
+        }
+      ],
+      "layout": {
+        "type": "sphere",
+        "spread": 0.96
+      },
+      "challenges": [
+        {
+          "id": "tunnel-flap",
+          "q": "The branch office loses its link for about 40 seconds, then it comes back, every six minutes.",
+          "answer": [
+            "s2s"
+          ],
+          "partial": [
+            "onprem"
+          ],
+          "why": "A drop that returns on a timer is the IPsec tunnel renegotiating: phase 1 or phase 2 is failing and retrying. Check the tunnel status and the IKE logs on the Site-to-Site VPN.",
+          "whyPart": "The office is the one that notices, but the office is the victim here. The tunnel is what drops.",
+          "whyWrong": "That node does not drop on a six-minute cycle. The pattern is a tunnel renegotiation.",
+          "missed": "an IPsec tunnel flapping"
+        },
+        {
+          "id": "tgw-route",
+          "q": "A new spoke VPC reaches the internet, but nothing in the shared services VPC.",
+          "answer": [
+            "tgw"
+          ],
+          "partial": [
+            "pl"
+          ],
+          "why": "The spoke has no route to the shared services VPC, so the traffic never reaches the Transit Gateway attachment. Check the TGW route table associations and the spoke's own route table.",
+          "whyPart": "PrivateLink is one way to reach shared services, but a missing route stops the packet before any endpoint is chosen.",
+          "whyWrong": "The internet path works, so routing out of the VPC is fine. What is missing is a route to the other VPC.",
+          "missed": "a route missing from the Transit Gateway"
+        },
+        {
+          "id": "privatelink",
+          "q": "The PrivateLink endpoint answers with a connection reset, while the service behind it reports healthy.",
+          "answer": [
+            "pl"
+          ],
+          "partial": [
+            "tgw"
+          ],
+          "why": "The endpoint is up but the service will not accept from it: check the endpoint's network interface, the security group on the service side, and that the endpoint service is accepting connections.",
+          "whyPart": "The Transit Gateway carries the traffic to PrivateLink, but the reset comes from the endpoint itself.",
+          "whyWrong": "Nothing there resets a connection. The reset is on the PrivateLink path.",
+          "missed": "PrivateLink failing"
+        }
+      ],
+      "deploy": {
+        "label": "Deploy to production",
+        "stages": [
+          "commit",
+          "test",
+          "build",
+          "gate",
+          "deploy"
+        ],
+        "duration": 15500,
+        "hold": true,
+        "steps": [
+          {
+            "t": 0,
+            "stage": "commit",
+            "say": "Push to main: the new API build, 96 tests queued.",
+            "hud": {
+              "rps": 120,
+              "blocked": 0,
+              "p95": 180,
+              "instances": 2,
+              "cost": 520
+            }
+          },
+          {
+            "t": 2400,
+            "stage": "test",
+            "say": "96 tests pass, including the tunnel and route checks.",
+            "hud": {
+              "rps": 120,
+              "blocked": 0,
+              "p95": 180,
+              "instances": 2,
+              "cost": 520
+            }
+          },
+          {
+            "t": 4800,
+            "stage": "build",
+            "say": "The image builds and lands in the registry.",
+            "hud": {
+              "rps": 120,
+              "blocked": 0,
+              "p95": 182,
+              "instances": 2,
+              "cost": 520
+            }
+          },
+          {
+            "t": 7200,
+            "stage": "gate",
+            "say": "Manual gate: approved, the change window is open.",
+            "hud": {
+              "rps": 120,
+              "blocked": 0,
+              "p95": 182,
+              "instances": 2,
+              "cost": 520
+            }
+          },
+          {
+            "t": 9600,
+            "stage": "deploy",
+            "say": "The second workload instance registers behind PrivateLink and takes client traffic.",
+            "nodes": {
+              "ec2": {
+                "state": "ok"
+              },
+              "ec2c": {
+                "state": "scale"
+              }
+            },
+            "reveal": [
+              "ec2c"
+            ],
+            "flows": [
+              "user",
+              "user2"
+            ],
+            "hud": {
+              "rps": 120,
+              "blocked": 0,
+              "p95": 165,
+              "instances": 3,
+              "cost": 585
+            }
+          },
+          {
+            "t": 12600,
+            "stage": "deploy",
+            "say": "Steady state: three instances, $585 a month.",
+            "flows": [
+              "user",
+              "user2"
+            ],
+            "hud": {
+              "rps": 120,
+              "blocked": 0,
+              "p95": 160,
+              "instances": 3,
+              "cost": 585
+            }
+          }
+        ]
+      }
+    },
+    "web": {
+      "id": "web",
+      "slug": "web",
+      "kind": "project",
+      "project": "web",
+      "kicker": "Training project · Security",
+      "title": "Secure AWS Web Platform",
+      "sub": "Defense-in-depth architecture and automated remediation",
+      "view": {
+        "cx": 607,
+        "cy": 420,
+        "w": 1140,
+        "h": 620
+      },
+      "w": 1240,
+      "h": 800,
+      "nodes": [
+        {
+          "id": "r53",
+          "t": "Route 53",
+          "s": "DNS",
+          "c": "#8C4FFF",
+          "g": "r53",
+          "x": 150,
+          "y": 230,
+          "z": 70,
+          "detail": "Public DNS in front of CloudFront. The origin is never named directly."
+        },
+        {
+          "id": "cf",
+          "t": "CloudFront + WAF",
+          "s": "edge cache",
+          "c": "#8C4FFF",
+          "g": "globe",
+          "x": 370,
+          "y": 230,
+          "z": 120,
+          "detail": "CloudFront terminates TLS at the edge and forwards to the ALB behind a secret origin header, so the load balancer answers only CloudFront."
+        },
+        {
+          "id": "alb",
+          "t": "ALB",
+          "s": "two AZs",
+          "c": "#8C4FFF",
+          "g": "alb",
+          "x": 590,
+          "y": 230,
+          "z": 40,
+          "detail": "Public load balancer across two AZs, the single entry into the private app tier."
+        },
+        {
+          "id": "ec2",
+          "t": "EC2",
+          "s": "SSM only",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 820,
+          "y": 230,
+          "z": 0,
+          "detail": "App instance in a private subnet with no SSH key pair: access is through Systems Manager only, behind tiered security groups and NACLs."
+        },
+        {
+          "id": "rds",
+          "t": "RDS MySQL",
+          "s": "private",
+          "c": "#C925D1",
+          "g": "db",
+          "x": 1050,
+          "y": 230,
+          "z": -70,
+          "detail": "Managed MySQL in the private subnets, reachable from the app tier security group and nowhere else."
+        },
+        {
+          "id": "efs",
+          "t": "EFS",
+          "s": "shared",
+          "c": "#7AA116",
+          "g": "efs",
+          "x": 820,
+          "y": 400,
+          "z": -10,
+          "detail": "Shared file system for the app tier, mounted inside the private subnets."
+        },
+        {
+          "id": "ssm",
+          "t": "Systems Manager",
+          "s": "no SSH keys",
+          "c": "#E7157B",
+          "g": "key",
+          "x": 820,
+          "y": 80,
+          "z": 60,
+          "detail": "Session Manager replaces SSH and bastion hosts. No key pairs exist anywhere in the stack."
+        },
+        {
+          "id": "ct",
+          "t": "CloudTrail",
+          "s": "audit",
+          "c": "#E7157B",
+          "g": "trail",
+          "x": 370,
+          "y": 600,
+          "z": 0,
+          "detail": "CloudTrail records the API calls in the account; its events are what the remediation rule watches."
+        },
+        {
+          "id": "eb",
+          "t": "EventBridge",
+          "s": "rule",
+          "c": "#E7157B",
+          "g": "bolt",
+          "x": 590,
+          "y": 600,
+          "z": 30,
+          "detail": "EventBridge matches the CloudTrail event and invokes the remediation function."
+        },
+        {
+          "id": "lam",
+          "t": "Lambda",
+          "s": "remediation",
+          "c": "#ED7100",
+          "g": "lambda",
+          "x": 820,
+          "y": 600,
+          "z": 60,
+          "detail": "Revokes any security-group rule that opens SSH or RDP, automatically, with the test recorded in the repo."
+        },
+        {
+          "id": "s3",
+          "t": "S3",
+          "s": "backups · vault lock",
+          "c": "#7AA116",
+          "g": "s3",
+          "x": 1050,
+          "y": 470,
+          "z": -30,
+          "detail": "Backup target with Vault Lock: once written, the copies cannot be deleted or shortened."
+        },
+        {
+          "id": "ec2b",
+          "t": "EC2 · web-2",
+          "s": "second target",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 820,
+          "y": 330,
+          "z": 0,
+          "detail": "The instance the pipeline adds on a deploy: it joins the ALB target group, passes its health check and starts taking half the traffic.",
+          "hidden": true
+        }
+      ],
+      "zones": [
+        {
+          "x": 490,
+          "y": 150,
+          "w": 400,
+          "h": 190,
+          "z": -40,
+          "l": "PUBLIC SUBNETS"
+        },
+        {
+          "x": 730,
+          "y": 150,
+          "w": 390,
+          "h": 400,
+          "z": -70,
+          "l": "PRIVATE SUBNETS"
+        },
+        {
+          "x": 280,
+          "y": 530,
+          "w": 640,
+          "h": 170,
+          "z": -30,
+          "l": "SECURITY & AUDIT"
+        },
+        {
+          "x": 60,
+          "y": 150,
+          "w": 170,
+          "h": 130,
+          "z": -10,
+          "l": "DNS"
+        }
+      ],
+      "edges": [
+        {
+          "a": "r53",
+          "b": "cf",
+          "f": "req"
+        },
+        {
+          "a": "cf",
+          "b": "alb",
+          "f": "req"
+        },
+        {
+          "a": "alb",
+          "b": "ec2",
+          "f": "req"
+        },
+        {
+          "a": "ec2",
+          "b": "rds",
+          "f": "req"
+        },
+        {
+          "a": "ec2",
+          "b": "efs",
+          "f": "data"
+        },
+        {
+          "a": "ssm",
+          "b": "ec2",
+          "f": "sec",
+          "dash": true
+        },
+        {
+          "a": "ct",
+          "b": "eb",
+          "f": "sec"
+        },
+        {
+          "a": "eb",
+          "b": "lam",
+          "f": "sec"
+        },
+        {
+          "a": "lam",
+          "b": "alb",
+          "f": "sec",
+          "dash": true,
+          "curve": -0.35
+        },
+        {
+          "a": "rds",
+          "b": "s3",
+          "f": "data",
+          "dash": true
+        },
+        {
+          "a": "alb",
+          "b": "ec2b",
+          "f": "req2",
+          "hidden": true
+        }
+      ],
+      "flows": [
+        {
+          "id": "req",
+          "label": "user request",
+          "c": "#CBA36B",
+          "speed": 210,
+          "path": [
+            "r53",
+            "cf",
+            "alb",
+            "ec2",
+            "rds"
+          ]
+        },
+        {
+          "id": "sec",
+          "label": "remediation loop",
+          "c": "#DD344C",
+          "speed": 170,
+          "path": [
+            "ct",
+            "eb",
+            "lam",
+            "alb"
+          ]
+        },
+        {
+          "id": "data",
+          "label": "backup path",
+          "c": "#7AA116",
+          "speed": 140,
+          "path": [
+            "rds",
+            "s3"
+          ]
+        },
+        {
+          "id": "req2",
+          "c": "#CBA36B",
+          "speed": 210,
+          "path": [
+            "r53",
+            "cf",
+            "alb",
+            "ec2b"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        "Route 53",
+        "CloudFront + WAF",
+        "ALB",
+        "EC2",
+        "RDS MySQL"
+      ],
+      "mini": "miniWeb",
+      "scenarios": [
+        {
+          "id": "normal",
+          "label": "Normal request",
+          "summary": "Edge to database with no keys anywhere",
+          "duration": 9800,
+          "steps": [
+            {
+              "t": 0,
+              "say": "Route 53 points at CloudFront, so the origin is never named publicly.",
+              "nodes": {
+                "r53": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "r53",
+              "hud": {
+                "rps": 300,
+                "blocked": 0,
+                "p95": 120,
+                "instances": 1,
+                "cost": 380
+              }
+            },
+            {
+              "t": 2200,
+              "say": "CloudFront terminates TLS and forwards to the ALB behind a secret origin header.",
+              "nodes": {
+                "cf": {
+                  "state": "hot"
+                },
+                "alb": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "cf",
+              "hud": {
+                "rps": 300,
+                "blocked": 0,
+                "p95": 95,
+                "instances": 1,
+                "cost": 380
+              }
+            },
+            {
+              "t": 4600,
+              "say": "The instance in the private subnet reads RDS. No SSH key exists: access is through Systems Manager.",
+              "nodes": {
+                "ec2": {
+                  "state": "hot"
+                },
+                "ssm": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "ec2",
+              "hud": {
+                "rps": 300,
+                "blocked": 0,
+                "p95": 110,
+                "instances": 1,
+                "cost": 390
+              }
+            },
+            {
+              "t": 7000,
+              "say": "The backup path copies to S3 with Vault Lock, so the copies cannot be deleted.",
+              "nodes": {
+                "s3": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "req",
+                "data"
+              ],
+              "focus": "s3",
+              "hud": {
+                "rps": 300,
+                "blocked": 0,
+                "p95": 110,
+                "instances": 1,
+                "cost": 410
+              }
+            }
+          ]
+        },
+        {
+          "id": "attack",
+          "label": "Someone opens SSH to the world",
+          "summary": "CloudTrail to Lambda, automatically",
+          "duration": 10000,
+          "steps": [
+            {
+              "t": 0,
+              "say": "A security group rule appears that allows SSH from anywhere.",
+              "nodes": {
+                "ec2": {
+                  "state": "warn"
+                }
+              },
+              "focus": "ec2",
+              "hud": {
+                "rps": 320,
+                "blocked": 0,
+                "p95": 130,
+                "instances": 1,
+                "cost": 380
+              }
+            },
+            {
+              "t": 2200,
+              "say": "CloudTrail records the API call that made the change.",
+              "nodes": {
+                "ct": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "sec"
+              ],
+              "focus": "ct",
+              "hud": {
+                "rps": 340,
+                "blocked": 0,
+                "p95": 140,
+                "instances": 1,
+                "cost": 380
+              }
+            },
+            {
+              "t": 4600,
+              "say": "The EventBridge rule matches it and invokes the remediation function.",
+              "nodes": {
+                "eb": {
+                  "state": "hot"
+                },
+                "lam": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "sec"
+              ],
+              "focus": "eb",
+              "hud": {
+                "rps": 340,
+                "blocked": 0.04,
+                "p95": 150,
+                "instances": 1,
+                "cost": 380
+              }
+            },
+            {
+              "t": 7200,
+              "say": "Lambda revokes the rule. The load balancer kept serving, and there was never a key pair to steal.",
+              "nodes": {
+                "lam": {
+                  "state": "block"
+                },
+                "alb": {
+                  "state": "ok"
+                },
+                "ec2": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "sec"
+              ],
+              "focus": "lam",
+              "hud": {
+                "rps": 340,
+                "blocked": 0.04,
+                "p95": 145,
+                "instances": 1,
+                "cost": 400
+              }
+            }
+          ]
+        },
+        {
+          "id": "spike",
+          "label": "Traffic spike",
+          "summary": "Where this design bends",
+          "duration": 10400,
+          "steps": [
+            {
+              "t": 0,
+              "say": "A launch announcement lands and request volume climbs.",
+              "nodes": {
+                "cf": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "cf",
+              "hud": {
+                "rps": 900,
+                "blocked": 0,
+                "p95": 180,
+                "instances": 1,
+                "cost": 380
+              }
+            },
+            {
+              "t": 2400,
+              "say": "CloudFront absorbs the cacheable half at the edge.",
+              "nodes": {
+                "cf": {
+                  "state": "warn"
+                },
+                "alb": {
+                  "state": "warn"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "cf",
+              "hud": {
+                "rps": 2400,
+                "blocked": 0,
+                "p95": 260,
+                "instances": 1,
+                "cost": 420
+              }
+            },
+            {
+              "t": 5000,
+              "say": "The app instance's CPU climbs; EFS is shared, so any instance can serve the upload.",
+              "nodes": {
+                "ec2": {
+                  "state": "warn"
+                },
+                "efs": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "ec2",
+              "hud": {
+                "rps": 2400,
+                "blocked": 0,
+                "p95": 620,
+                "instances": 1,
+                "cost": 460
+              }
+            },
+            {
+              "t": 7600,
+              "say": "RDS takes the connection load, and that is the ceiling to watch in this design.",
+              "nodes": {
+                "rds": {
+                  "state": "crit"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "rds",
+              "hud": {
+                "rps": 2400,
+                "blocked": 0,
+                "p95": 980,
+                "instances": 1,
+                "cost": 500
+              }
+            }
+          ]
+        },
+        {
+          "id": "failover",
+          "label": "One AZ fails",
+          "summary": "Two subnets, one survivor",
+          "duration": 11000,
+          "steps": [
+            {
+              "t": 0,
+              "say": "One availability zone stops answering.",
+              "nodes": {
+                "ec2": {
+                  "state": "fail"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "ec2",
+              "hud": {
+                "rps": 800,
+                "blocked": 0,
+                "p95": 900,
+                "instances": 1,
+                "cost": 380
+              }
+            },
+            {
+              "t": 2600,
+              "say": "The ALB stops sending traffic to the unhealthy target.",
+              "nodes": {
+                "alb": {
+                  "state": "warn"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "alb",
+              "hud": {
+                "rps": 800,
+                "blocked": 0,
+                "p95": 1200,
+                "instances": 1,
+                "cost": 380
+              }
+            },
+            {
+              "t": 5400,
+              "say": "The instance is replaced in the surviving AZ. Nothing lived on its disk: state is in RDS and EFS.",
+              "nodes": {
+                "ec2": {
+                  "state": "ok"
+                },
+                "efs": {
+                  "state": "ok"
+                },
+                "rds": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "ec2",
+              "hud": {
+                "rps": 800,
+                "blocked": 0,
+                "p95": 420,
+                "instances": 1,
+                "cost": 400
+              }
+            },
+            {
+              "t": 8200,
+              "say": "The target group reports healthy again and traffic returns to normal.",
+              "nodes": {
+                "alb": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "alb",
+              "hud": {
+                "rps": 800,
+                "blocked": 0,
+                "p95": 180,
+                "instances": 1,
+                "cost": 400
+              }
+            }
+          ]
+        }
+      ],
+      "layout": {
+        "type": "sphere",
+        "spread": 0.96
+      },
+      "challenges": [
+        {
+          "id": "rds-pool",
+          "q": "p95 jumps to 2.1s and 12% of requests return 5xx. The app server's CPU sits at 20%.",
+          "answer": [
+            "rds"
+          ],
+          "partial": [
+            "ec2"
+          ],
+          "why": "RDS is the bottleneck: every app thread is parked waiting for a connection, which is why CPU stays idle while requests queue. Check DatabaseConnections and the pool wait time.",
+          "whyPart": "The 5xx come from the app server, but its CPU is idle, so it is waiting on something behind it. Follow the request one hop further.",
+          "whyWrong": "Nothing on that node explains a 2.1s wait with idle CPU. The queue is at the database: the connection pool is exhausted.",
+          "missed": "saturated RDS connection pool"
+        },
+        {
+          "id": "alb-target",
+          "q": "Every 30 seconds the ALB reports one target unhealthy and traffic bounces between the two instances.",
+          "answer": [
+            "ec2"
+          ],
+          "partial": [
+            "alb"
+          ],
+          "why": "The instance behind the target is the one failing its health check: it answers /health slowly or not at all while the other one is fine. Read the target's health-check reason in the ALB.",
+          "whyPart": "The ALB is the one reporting, and the ALB is healthy; it is telling you a target behind it is not.",
+          "whyWrong": "That node is not in the path of the failing check. The ALB names the target; the fault is on the instance behind it.",
+          "missed": "an ALB target failing health checks"
+        },
+        {
+          "id": "waf-rule",
+          "q": "Right after a WAF rule change, real customers get 403 on checkout and the bots still get through.",
+          "answer": [
+            "cf"
+          ],
+          "partial": [
+            "r53"
+          ],
+          "why": "CloudFront is where the WAF rules run, so a 403 that starts with a rule change means the rule is matching the wrong thing. Read the WAF logs for the blocked requests and the rule that fired.",
+          "whyPart": "DNS is fine and the requests arrive. The block happens after the edge resolves, at the WAF.",
+          "whyWrong": "Nothing there blocks a request. A 403 straight after a rule change points at the WAF rules on CloudFront.",
+          "missed": "WAF blocking legitimate traffic after a rule change"
+        },
+        {
+          "id": "ssh-open",
+          "q": "An SSH rule was opened to 0.0.0.0/0 at 02:14 and nobody on the team says they did it.",
+          "answer": [
+            "ec2"
+          ],
+          "partial": [
+            "ct"
+          ],
+          "why": "The rule lives on the instance's security group, so close it there first. CloudTrail then tells you who called AuthorizeSecurityGroupIngress.",
+          "whyPart": "CloudTrail is where the who comes from and you will need it, but the exposed thing to close is the security group on the instance.",
+          "whyWrong": "That node does not hold security-group rules. Find the instance with the open port, then read CloudTrail for the caller.",
+          "missed": "an SSH rule opened to the world"
+        }
+      ],
+      "deploy": {
+        "label": "Deploy to production",
+        "stages": [
+          "commit",
+          "test",
+          "build",
+          "gate",
+          "deploy"
+        ],
+        "duration": 15500,
+        "hold": true,
+        "steps": [
+          {
+            "t": 0,
+            "stage": "commit",
+            "say": "Push to main: three commits, 412 tests queued.",
+            "hud": {
+              "rps": 300,
+              "blocked": 0,
+              "p95": 110,
+              "instances": 1,
+              "cost": 380
+            }
+          },
+          {
+            "t": 2400,
+            "stage": "test",
+            "say": "412 tests pass in 1m 12s. Nothing to fix.",
+            "hud": {
+              "rps": 300,
+              "blocked": 0,
+              "p95": 110,
+              "instances": 1,
+              "cost": 380
+            }
+          },
+          {
+            "t": 4800,
+            "stage": "build",
+            "say": "The image builds and is pushed to the registry, tagged with the commit.",
+            "hud": {
+              "rps": 300,
+              "blocked": 0,
+              "p95": 112,
+              "instances": 1,
+              "cost": 390
+            }
+          },
+          {
+            "t": 7200,
+            "stage": "gate",
+            "say": "Manual gate: the on-call engineer approves the deploy.",
+            "hud": {
+              "rps": 300,
+              "blocked": 0,
+              "p95": 112,
+              "instances": 1,
+              "cost": 390
+            }
+          },
+          {
+            "t": 9600,
+            "stage": "deploy",
+            "say": "The new instance joins the target group, passes its check and takes half the traffic.",
+            "nodes": {
+              "ec2": {
+                "state": "ok"
+              },
+              "ec2b": {
+                "state": "scale"
+              }
+            },
+            "reveal": [
+              "ec2b"
+            ],
+            "flows": [
+              "req",
+              "req2"
+            ],
+            "hud": {
+              "rps": 300,
+              "blocked": 0,
+              "p95": 100,
+              "instances": 2,
+              "cost": 410
+            }
+          },
+          {
+            "t": 12600,
+            "stage": "deploy",
+            "say": "Steady state: two instances, half the traffic each, $410 a month.",
+            "flows": [
+              "req",
+              "req2"
+            ],
+            "hud": {
+              "rps": 300,
+              "blocked": 0,
+              "p95": 95,
+              "instances": 2,
+              "cost": 410
+            }
+          }
+        ]
+      }
+    },
+    "retail": {
+      "id": "retail",
+      "slug": "retail",
+      "kind": "project",
+      "project": "retail",
+      "kicker": "Capstone · Migration and CI/CD",
+      "title": "Three-Tier AWS Migration",
+      "sub": "RetailEdge Inc. three-tier target, built in Terraform",
+      "view": {
+        "cx": 610,
+        "cy": 412,
+        "w": 1140,
+        "h": 660
+      },
+      "w": 1240,
+      "h": 800,
+      "nodes": [
+        {
+          "id": "r53",
+          "t": "Route 53",
+          "s": "DNS",
+          "c": "#8C4FFF",
+          "g": "r53",
+          "x": 150,
+          "y": 210,
+          "z": 70,
+          "detail": "DNS entry for the migrated storefront."
+        },
+        {
+          "id": "cf",
+          "t": "CloudFront",
+          "s": "edge cache",
+          "c": "#8C4FFF",
+          "g": "globe",
+          "x": 370,
+          "y": 210,
+          "z": 120,
+          "detail": "Edge cache in front of the ALB, the same shape as the platform it replaced."
+        },
+        {
+          "id": "alb",
+          "t": "ALB",
+          "s": "public",
+          "c": "#8C4FFF",
+          "g": "alb",
+          "x": 590,
+          "y": 210,
+          "z": 40,
+          "detail": "Public load balancer and the front door of the three-tier stack."
+        },
+        {
+          "id": "w1",
+          "t": "EC2 · web-1",
+          "s": "Auto Scaling",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 820,
+          "y": 130,
+          "z": 0,
+          "detail": "App tier member of the Auto Scaling group behind the ALB."
+        },
+        {
+          "id": "w2",
+          "t": "EC2 · web-2",
+          "s": "Auto Scaling",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 820,
+          "y": 300,
+          "z": 0,
+          "detail": "Second app tier member, same Auto Scaling group, so the tier can grow past one instance."
+        },
+        {
+          "id": "rds",
+          "t": "RDS MySQL",
+          "s": "primary",
+          "c": "#C925D1",
+          "g": "db",
+          "x": 1050,
+          "y": 215,
+          "z": -70,
+          "detail": "Managed MySQL primary: the target of the DMS migration and the source of the nightly dump."
+        },
+        {
+          "id": "redis",
+          "t": "ElastiCache",
+          "s": "Redis",
+          "c": "#C925D1",
+          "g": "cache",
+          "x": 820,
+          "y": 470,
+          "z": 20,
+          "detail": "ElastiCache Redis beside the app tier, the cache layer of the three-tier target."
+        },
+        {
+          "id": "onprem",
+          "t": "On-prem DB",
+          "s": "legacy",
+          "c": "#3D4759",
+          "g": "db",
+          "x": 150,
+          "y": 640,
+          "z": -20,
+          "detail": "The legacy RetailEdge database still on-premises, the source side of the migration."
+        },
+        {
+          "id": "dms",
+          "t": "DMS",
+          "s": "replicate",
+          "c": "#E7157B",
+          "g": "dms",
+          "x": 400,
+          "y": 640,
+          "z": 30,
+          "detail": "AWS DMS replicates the legacy database into RDS MySQL, so cutover is a switch rather than a rebuild."
+        },
+        {
+          "id": "lam",
+          "t": "Lambda",
+          "s": "nightly dump",
+          "c": "#ED7100",
+          "g": "lambda",
+          "x": 820,
+          "y": 650,
+          "z": 60,
+          "detail": "Nightly Lambda dump of the database."
+        },
+        {
+          "id": "s3",
+          "t": "S3",
+          "s": "backups",
+          "c": "#7AA116",
+          "g": "s3",
+          "x": 1050,
+          "y": 480,
+          "z": -30,
+          "detail": "Where the nightly dump lands."
+        },
+        {
+          "id": "w3",
+          "t": "EC2 · web-3",
+          "s": "third target",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 700,
+          "y": 330,
+          "z": 0,
+          "detail": "The instance the deploy adds to the Auto Scaling group: it registers with the ALB and shares the request load.",
+          "hidden": true
+        }
+      ],
+      "zones": [
+        {
+          "x": 730,
+          "y": 60,
+          "w": 180,
+          "h": 320,
+          "z": -40,
+          "l": "AUTO SCALING"
+        },
+        {
+          "x": 960,
+          "y": 120,
+          "w": 230,
+          "h": 200,
+          "z": -60,
+          "l": "DATA"
+        },
+        {
+          "x": 60,
+          "y": 560,
+          "w": 330,
+          "h": 170,
+          "z": -30,
+          "l": "ON-PREMISES"
+        },
+        {
+          "x": 100,
+          "y": 150,
+          "w": 250,
+          "h": 120,
+          "z": -10,
+          "l": "EDGE"
+        }
+      ],
+      "edges": [
+        {
+          "a": "r53",
+          "b": "cf",
+          "f": "req"
+        },
+        {
+          "a": "cf",
+          "b": "alb",
+          "f": "req"
+        },
+        {
+          "a": "alb",
+          "b": "w1",
+          "f": "req"
+        },
+        {
+          "a": "alb",
+          "b": "w2",
+          "f": "req"
+        },
+        {
+          "a": "w1",
+          "b": "rds",
+          "f": "req"
+        },
+        {
+          "a": "w2",
+          "b": "rds",
+          "f": "req"
+        },
+        {
+          "a": "w1",
+          "b": "redis",
+          "f": "data"
+        },
+        {
+          "a": "onprem",
+          "b": "dms",
+          "f": "mig",
+          "dash": true
+        },
+        {
+          "a": "dms",
+          "b": "rds",
+          "f": "mig",
+          "dash": true,
+          "curve": 0.28
+        },
+        {
+          "a": "rds",
+          "b": "lam",
+          "f": "back",
+          "dash": true
+        },
+        {
+          "a": "lam",
+          "b": "s3",
+          "f": "back",
+          "dash": true
+        },
+        {
+          "a": "alb",
+          "b": "w3",
+          "f": "req2",
+          "hidden": true
+        }
+      ],
+      "flows": [
+        {
+          "id": "req",
+          "label": "user request",
+          "c": "#CBA36B",
+          "speed": 220,
+          "path": [
+            "r53",
+            "cf",
+            "alb",
+            "w1",
+            "rds"
+          ]
+        },
+        {
+          "id": "mig",
+          "label": "DMS replication",
+          "c": "#7AA116",
+          "speed": 160,
+          "path": [
+            "onprem",
+            "dms",
+            "rds"
+          ]
+        },
+        {
+          "id": "back",
+          "label": "nightly dump",
+          "c": "#DD344C",
+          "speed": 150,
+          "path": [
+            "rds",
+            "lam",
+            "s3"
+          ]
+        },
+        {
+          "id": "req2",
+          "c": "#CBA36B",
+          "speed": 210,
+          "path": [
+            "r53",
+            "cf",
+            "alb",
+            "w3"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        "Route 53",
+        "CloudFront",
+        "ALB",
+        "EC2 web-1",
+        "RDS MySQL"
+      ],
+      "mini": "miniRetail",
+      "scenarios": [
+        {
+          "id": "normal",
+          "label": "Normal traffic",
+          "summary": "Cache first, database second",
+          "duration": 9800,
+          "steps": [
+            {
+              "t": 0,
+              "say": "The storefront resolves through Route 53 to CloudFront.",
+              "nodes": {
+                "r53": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "r53",
+              "hud": {
+                "rps": 400,
+                "blocked": 0,
+                "p95": 110,
+                "instances": 2,
+                "cost": 480
+              }
+            },
+            {
+              "t": 2200,
+              "say": "The ALB spreads requests across the Auto Scaling group.",
+              "nodes": {
+                "alb": {
+                  "state": "hot"
+                },
+                "w1": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "alb",
+              "hud": {
+                "rps": 400,
+                "blocked": 0,
+                "p95": 105,
+                "instances": 2,
+                "cost": 480
+              }
+            },
+            {
+              "t": 4600,
+              "say": "Repeated reads come off ElastiCache, so RDS sees far fewer queries.",
+              "nodes": {
+                "redis": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "redis",
+              "hud": {
+                "rps": 400,
+                "blocked": 0,
+                "p95": 70,
+                "instances": 2,
+                "cost": 500
+              }
+            },
+            {
+              "t": 7000,
+              "say": "Nightly, Lambda dumps the database into S3.",
+              "nodes": {
+                "lam": {
+                  "state": "ok"
+                },
+                "s3": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "back"
+              ],
+              "focus": "lam",
+              "hud": {
+                "rps": 400,
+                "blocked": 0,
+                "p95": 70,
+                "instances": 2,
+                "cost": 520
+              }
+            }
+          ]
+        },
+        {
+          "id": "spike",
+          "label": "Black Friday",
+          "summary": "The tier that scales, and the one that does not",
+          "duration": 10600,
+          "steps": [
+            {
+              "t": 0,
+              "say": "Traffic triples in a minute.",
+              "nodes": {
+                "cf": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "cf",
+              "hud": {
+                "rps": 700,
+                "blocked": 0,
+                "p95": 140,
+                "instances": 2,
+                "cost": 480
+              }
+            },
+            {
+              "t": 2400,
+              "say": "The Auto Scaling group adds app instances behind the load balancer.",
+              "nodes": {
+                "w1": {
+                  "state": "scale"
+                },
+                "w2": {
+                  "state": "scale"
+                },
+                "alb": {
+                  "state": "warn"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "w1",
+              "hud": {
+                "rps": 2600,
+                "blocked": 0,
+                "p95": 260,
+                "instances": 6,
+                "cost": 760
+              }
+            },
+            {
+              "t": 5200,
+              "say": "Redis takes the read burst before it reaches the database.",
+              "nodes": {
+                "redis": {
+                  "state": "hot"
+                },
+                "w1": {
+                  "state": "ok"
+                },
+                "w2": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "redis",
+              "hud": {
+                "rps": 2600,
+                "blocked": 0,
+                "p95": 120,
+                "instances": 6,
+                "cost": 790
+              }
+            },
+            {
+              "t": 7800,
+              "say": "RDS stays the write path, and that is the number to watch.",
+              "nodes": {
+                "rds": {
+                  "state": "crit"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "rds",
+              "hud": {
+                "rps": 2600,
+                "blocked": 0,
+                "p95": 240,
+                "instances": 6,
+                "cost": 820
+              }
+            }
+          ]
+        },
+        {
+          "id": "attack",
+          "label": "Card-testing attack",
+          "summary": "The edge earns its keep",
+          "duration": 10400,
+          "steps": [
+            {
+              "t": 0,
+              "say": "Card-testing bots hit the checkout endpoint.",
+              "nodes": {
+                "cf": {
+                  "state": "warn"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "cf",
+              "hud": {
+                "rps": 900,
+                "blocked": 0.08,
+                "p95": 300,
+                "instances": 2,
+                "cost": 480
+              }
+            },
+            {
+              "t": 2400,
+              "say": "CloudFront and WAF rate-limit and block the source ranges.",
+              "nodes": {
+                "cf": {
+                  "state": "block"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "cf",
+              "hud": {
+                "rps": 900,
+                "blocked": 0.64,
+                "p95": 150,
+                "instances": 2,
+                "cost": 480
+              },
+              "blockAt": "cf"
+            },
+            {
+              "t": 5200,
+              "say": "The app tier only sees the surviving traffic; Redis and RDS are untouched.",
+              "nodes": {
+                "w1": {
+                  "state": "ok"
+                },
+                "redis": {
+                  "state": "ok"
+                },
+                "rds": {
+                  "state": "ok"
+                }
+              },
+              "focus": "w1",
+              "hud": {
+                "rps": 900,
+                "blocked": 0.64,
+                "p95": 120,
+                "instances": 2,
+                "cost": 480
+              },
+              "blockAt": "cf"
+            },
+            {
+              "t": 7600,
+              "say": "DMS keeps replicating in the background, unaffected by anything at the edge.",
+              "nodes": {
+                "dms": {
+                  "state": "hot"
+                },
+                "onprem": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "mig"
+              ],
+              "focus": "dms",
+              "hud": {
+                "rps": 900,
+                "blocked": 0.64,
+                "p95": 120,
+                "instances": 2,
+                "cost": 500
+              }
+            }
+          ]
+        },
+        {
+          "id": "failover",
+          "label": "Cutover",
+          "summary": "From on-premises to RDS, then the dump",
+          "duration": 11200,
+          "steps": [
+            {
+              "t": 0,
+              "say": "The legacy database is still on-premises, and DMS is replicating it into RDS.",
+              "nodes": {
+                "onprem": {
+                  "state": "hot"
+                },
+                "dms": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "mig"
+              ],
+              "focus": "onprem",
+              "hud": {
+                "rps": 500,
+                "blocked": 0,
+                "p95": 160,
+                "instances": 2,
+                "cost": 480
+              }
+            },
+            {
+              "t": 2800,
+              "say": "Replication catches up and the app tier is pointed at RDS.",
+              "nodes": {
+                "dms": {
+                  "state": "ok"
+                },
+                "rds": {
+                  "state": "hot"
+                }
+              },
+              "flows": [
+                "mig",
+                "req"
+              ],
+              "focus": "dms",
+              "hud": {
+                "rps": 500,
+                "blocked": 0,
+                "p95": 130,
+                "instances": 2,
+                "cost": 500
+              }
+            },
+            {
+              "t": 5800,
+              "say": "The on-premises database is retired: the cutover is a switch, not a rebuild.",
+              "nodes": {
+                "onprem": {
+                  "state": "fail"
+                }
+              },
+              "flows": [
+                "req"
+              ],
+              "focus": "onprem",
+              "hud": {
+                "rps": 500,
+                "blocked": 0,
+                "p95": 120,
+                "instances": 2,
+                "cost": 500
+              }
+            },
+            {
+              "t": 8400,
+              "say": "The nightly dump keeps a copy in S3 outside the database.",
+              "nodes": {
+                "lam": {
+                  "state": "hot"
+                },
+                "s3": {
+                  "state": "ok"
+                }
+              },
+              "flows": [
+                "req",
+                "back"
+              ],
+              "focus": "lam",
+              "hud": {
+                "rps": 500,
+                "blocked": 0,
+                "p95": 120,
+                "instances": 2,
+                "cost": 520
+              }
+            }
+          ]
+        }
+      ],
+      "layout": {
+        "type": "sphere",
+        "spread": 0.96
+      },
+      "challenges": [
+        {
+          "id": "stampede",
+          "q": "The first requests after each deploy take about eight seconds, then everything is fast again.",
+          "answer": [
+            "redis"
+          ],
+          "partial": [
+            "w1",
+            "w2"
+          ],
+          "why": "Every instance misses the cache at once on a cold start, so they all hit RDS for the same keys. That is a stampede: warm the cache or put a lock on the miss.",
+          "whyPart": "The instances are where the slow requests are served, but they are slow because the cache in front of RDS is empty, not because they are busy.",
+          "whyWrong": "That node does not change at deploy time. The eight seconds is the cache refilling.",
+          "missed": "the cache stampede on a cold start"
+        },
+        {
+          "id": "dms-lag",
+          "q": "Rows written on-premises show up in AWS about 25 minutes late, and the gap keeps growing.",
+          "answer": [
+            "dms"
+          ],
+          "partial": [
+            "onprem"
+          ],
+          "why": "Replication is falling behind: check the task's replication lag and whether the source is writing faster than the task can apply.",
+          "whyPart": "The writes start on-premises, but the delay is in the copy, not in the source.",
+          "whyWrong": "Nothing there copies rows across. The lag is measured on the replication task.",
+          "missed": "DMS replication lag"
+        },
+        {
+          "id": "asg-max",
+          "q": "The Auto Scaling group is at its maximum size and p95 is still climbing with traffic.",
+          "answer": [
+            "w1",
+            "w2"
+          ],
+          "partial": [
+            "alb"
+          ],
+          "why": "The group is capped, so it cannot add another instance and the ones that exist take the whole load. Raise the maximum or the instance size.",
+          "whyPart": "The ALB is distributing fine; it has nothing more to distribute to.",
+          "whyWrong": "That node does not scale. The cap is on the Auto Scaling group behind the load balancer.",
+          "missed": "the ASG maxing out"
+        }
+      ],
+      "deploy": {
+        "label": "Deploy to production",
+        "stages": [
+          "commit",
+          "test",
+          "build",
+          "gate",
+          "deploy"
+        ],
+        "duration": 15500,
+        "hold": true,
+        "steps": [
+          {
+            "t": 0,
+            "stage": "commit",
+            "say": "Push to main: the checkout fix, 238 tests queued.",
+            "hud": {
+              "rps": 400,
+              "blocked": 0,
+              "p95": 110,
+              "instances": 2,
+              "cost": 480
+            }
+          },
+          {
+            "t": 2400,
+            "stage": "test",
+            "say": "238 tests pass, including the checkout flow end to end.",
+            "hud": {
+              "rps": 400,
+              "blocked": 0,
+              "p95": 110,
+              "instances": 2,
+              "cost": 480
+            }
+          },
+          {
+            "t": 4800,
+            "stage": "build",
+            "say": "The image builds and is pushed with the commit tag.",
+            "hud": {
+              "rps": 400,
+              "blocked": 0,
+              "p95": 112,
+              "instances": 2,
+              "cost": 480
+            }
+          },
+          {
+            "t": 7200,
+            "stage": "gate",
+            "say": "Manual gate: approved. This one is a fix, so it goes now.",
+            "hud": {
+              "rps": 400,
+              "blocked": 0,
+              "p95": 112,
+              "instances": 2,
+              "cost": 480
+            }
+          },
+          {
+            "t": 9600,
+            "stage": "deploy",
+            "say": "The new instance registers with the ALB and takes a third of the traffic.",
+            "nodes": {
+              "w1": {
+                "state": "ok"
+              },
+              "w2": {
+                "state": "ok"
+              },
+              "w3": {
+                "state": "scale"
+              }
+            },
+            "reveal": [
+              "w3"
+            ],
+            "flows": [
+              "req",
+              "req2"
+            ],
+            "hud": {
+              "rps": 400,
+              "blocked": 0,
+              "p95": 95,
+              "instances": 3,
+              "cost": 520
+            }
+          },
+          {
+            "t": 12600,
+            "stage": "deploy",
+            "say": "Steady state: three instances, $520 a month.",
+            "flows": [
+              "req",
+              "req2"
+            ],
+            "hud": {
+              "rps": 400,
+              "blocked": 0,
+              "p95": 90,
+              "instances": 3,
+              "cost": 520
+            }
+          }
+        ]
+      }
+    },
+    "miniHub": {
+      "id": "miniHub",
+      "kind": "mini",
+      "view": {
+        "cx": 310,
+        "cy": 165,
+        "w": 560,
+        "h": 320
+      },
+      "w": 620,
+      "h": 330,
+      "nodes": [
+        {
+          "id": "client",
+          "t": "Client",
+          "c": "#3D4759",
+          "g": "client",
+          "x": 60,
+          "y": 160,
+          "z": 20
+        },
+        {
+          "id": "cf",
+          "t": "CloudFront",
+          "c": "#8C4FFF",
+          "g": "globe",
+          "x": 190,
+          "y": 160,
+          "z": 70
+        },
+        {
+          "id": "alb",
+          "t": "ALB",
+          "c": "#8C4FFF",
+          "g": "alb",
+          "x": 320,
+          "y": 160,
+          "z": 20
+        },
+        {
+          "id": "w1",
+          "t": "EC2",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 450,
+          "y": 105,
+          "z": 0
+        },
+        {
+          "id": "rds",
+          "t": "RDS",
+          "c": "#C925D1",
+          "g": "db",
+          "x": 560,
+          "y": 160,
+          "z": -30
+        },
+        {
+          "id": "s3",
+          "t": "S3",
+          "c": "#7AA116",
+          "g": "s3",
+          "x": 190,
+          "y": 265,
+          "z": -10
+        },
+        {
+          "id": "tgw",
+          "t": "TGW",
+          "c": "#8C4FFF",
+          "g": "hub",
+          "x": 450,
+          "y": 265,
+          "z": -40
+        }
+      ],
+      "zones": [],
+      "edges": [
+        {
+          "a": "client",
+          "b": "cf"
+        },
+        {
+          "a": "cf",
+          "b": "alb"
+        },
+        {
+          "a": "alb",
+          "b": "w1"
+        },
+        {
+          "a": "w1",
+          "b": "rds"
+        },
+        {
+          "a": "cf",
+          "b": "s3",
+          "curve": 0.3
+        },
+        {
+          "a": "w1",
+          "b": "tgw",
+          "dash": true
+        }
+      ],
+      "flows": [
+        {
+          "id": "req",
+          "c": "#CBA36B",
+          "speed": 190,
+          "path": [
+            "client",
+            "cf",
+            "alb",
+            "w1",
+            "rds"
+          ]
+        },
+        {
+          "id": "hyb",
+          "c": "#DD344C",
+          "speed": 130,
+          "path": [
+            "tgw",
+            "w1"
+          ]
+        }
+      ],
+      "steps": []
+    },
+    "miniHybrid": {
+      "id": "miniHybrid",
+      "kind": "mini",
+      "view": {
+        "cx": 310,
+        "cy": 165,
+        "w": 560,
+        "h": 320
+      },
+      "w": 620,
+      "h": 330,
+      "nodes": [
+        {
+          "id": "onprem",
+          "t": "On-prem",
+          "c": "#3D4759",
+          "g": "office",
+          "x": 65,
+          "y": 75,
+          "z": 10
+        },
+        {
+          "id": "s2s",
+          "t": "S2S VPN",
+          "c": "#DD344C",
+          "g": "lock",
+          "x": 200,
+          "y": 75,
+          "z": 30
+        },
+        {
+          "id": "cvpn",
+          "t": "Client VPN",
+          "c": "#DD344C",
+          "g": "lock",
+          "x": 65,
+          "y": 255,
+          "z": 20
+        },
+        {
+          "id": "tgw",
+          "t": "TGW",
+          "c": "#8C4FFF",
+          "g": "hub",
+          "x": 330,
+          "y": 165,
+          "z": 0
+        },
+        {
+          "id": "pl",
+          "t": "PrivateLink",
+          "c": "#8C4FFF",
+          "g": "link",
+          "x": 460,
+          "y": 105,
+          "z": 30
+        },
+        {
+          "id": "ec2",
+          "t": "EC2",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 555,
+          "y": 165,
+          "z": 0
+        },
+        {
+          "id": "athena",
+          "t": "Athena",
+          "c": "#E7157B",
+          "g": "search",
+          "x": 330,
+          "y": 275,
+          "z": -30
+        }
+      ],
+      "zones": [],
+      "edges": [
+        {
+          "a": "onprem",
+          "b": "s2s",
+          "dash": true
+        },
+        {
+          "a": "s2s",
+          "b": "tgw",
+          "dash": true
+        },
+        {
+          "a": "cvpn",
+          "b": "tgw"
+        },
+        {
+          "a": "tgw",
+          "b": "pl"
+        },
+        {
+          "a": "pl",
+          "b": "ec2"
+        },
+        {
+          "a": "tgw",
+          "b": "athena",
+          "dash": true
+        }
+      ],
+      "flows": [
+        {
+          "id": "user",
+          "c": "#CBA36B",
+          "speed": 200,
+          "path": [
+            "cvpn",
+            "tgw",
+            "pl",
+            "ec2"
+          ]
+        },
+        {
+          "id": "hyb",
+          "c": "#7AA116",
+          "speed": 150,
+          "path": [
+            "onprem",
+            "s2s",
+            "tgw",
+            "ec2"
+          ]
+        }
+      ],
+      "steps": []
+    },
+    "miniWeb": {
+      "id": "miniWeb",
+      "kind": "mini",
+      "view": {
+        "cx": 310,
+        "cy": 165,
+        "w": 560,
+        "h": 320
+      },
+      "w": 620,
+      "h": 330,
+      "nodes": [
+        {
+          "id": "r53",
+          "t": "Route 53",
+          "c": "#8C4FFF",
+          "g": "r53",
+          "x": 60,
+          "y": 95,
+          "z": 20
+        },
+        {
+          "id": "cf",
+          "t": "CloudFront",
+          "c": "#8C4FFF",
+          "g": "globe",
+          "x": 175,
+          "y": 95,
+          "z": 60
+        },
+        {
+          "id": "alb",
+          "t": "ALB",
+          "c": "#8C4FFF",
+          "g": "alb",
+          "x": 290,
+          "y": 95,
+          "z": 20
+        },
+        {
+          "id": "ec2",
+          "t": "EC2",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 400,
+          "y": 95,
+          "z": 0
+        },
+        {
+          "id": "rds",
+          "t": "RDS",
+          "c": "#C925D1",
+          "g": "db",
+          "x": 530,
+          "y": 95,
+          "z": -30
+        },
+        {
+          "id": "ct",
+          "t": "CloudTrail",
+          "c": "#E7157B",
+          "g": "trail",
+          "x": 200,
+          "y": 250,
+          "z": 0
+        },
+        {
+          "id": "lam",
+          "t": "Lambda",
+          "c": "#ED7100",
+          "g": "lambda",
+          "x": 340,
+          "y": 250,
+          "z": 20
+        },
+        {
+          "id": "s3",
+          "t": "S3",
+          "c": "#7AA116",
+          "g": "s3",
+          "x": 530,
+          "y": 215,
+          "z": -20
+        }
+      ],
+      "zones": [],
+      "edges": [
+        {
+          "a": "r53",
+          "b": "cf"
+        },
+        {
+          "a": "cf",
+          "b": "alb"
+        },
+        {
+          "a": "alb",
+          "b": "ec2"
+        },
+        {
+          "a": "ec2",
+          "b": "rds"
+        },
+        {
+          "a": "ct",
+          "b": "lam"
+        },
+        {
+          "a": "lam",
+          "b": "alb",
+          "dash": true
+        },
+        {
+          "a": "rds",
+          "b": "s3",
+          "dash": true
+        }
+      ],
+      "flows": [
+        {
+          "id": "req",
+          "c": "#CBA36B",
+          "speed": 200,
+          "path": [
+            "r53",
+            "cf",
+            "alb",
+            "ec2",
+            "rds"
+          ]
+        },
+        {
+          "id": "sec",
+          "c": "#DD344C",
+          "speed": 150,
+          "path": [
+            "ct",
+            "lam",
+            "alb"
+          ]
+        }
+      ],
+      "steps": []
+    },
+    "miniRetail": {
+      "id": "miniRetail",
+      "kind": "mini",
+      "view": {
+        "cx": 310,
+        "cy": 165,
+        "w": 560,
+        "h": 320
+      },
+      "w": 620,
+      "h": 330,
+      "nodes": [
+        {
+          "id": "r53",
+          "t": "Route 53",
+          "c": "#8C4FFF",
+          "g": "r53",
+          "x": 60,
+          "y": 95,
+          "z": 20
+        },
+        {
+          "id": "cf",
+          "t": "CloudFront",
+          "c": "#8C4FFF",
+          "g": "globe",
+          "x": 175,
+          "y": 95,
+          "z": 60
+        },
+        {
+          "id": "alb",
+          "t": "ALB",
+          "c": "#8C4FFF",
+          "g": "alb",
+          "x": 290,
+          "y": 95,
+          "z": 20
+        },
+        {
+          "id": "w1",
+          "t": "EC2",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 400,
+          "y": 60,
+          "z": 0
+        },
+        {
+          "id": "w2",
+          "t": "EC2",
+          "c": "#ED7100",
+          "g": "ec2",
+          "x": 400,
+          "y": 145,
+          "z": 0
+        },
+        {
+          "id": "rds",
+          "t": "RDS",
+          "c": "#C925D1",
+          "g": "db",
+          "x": 535,
+          "y": 100,
+          "z": -30
+        },
+        {
+          "id": "onprem",
+          "t": "On-prem DB",
+          "c": "#3D4759",
+          "g": "db",
+          "x": 65,
+          "y": 265,
+          "z": -10
+        },
+        {
+          "id": "dms",
+          "t": "DMS",
+          "c": "#E7157B",
+          "g": "dms",
+          "x": 200,
+          "y": 265,
+          "z": 10
+        },
+        {
+          "id": "s3",
+          "t": "S3",
+          "c": "#7AA116",
+          "g": "s3",
+          "x": 535,
+          "y": 255,
+          "z": -20
+        }
+      ],
+      "zones": [],
+      "edges": [
+        {
+          "a": "r53",
+          "b": "cf"
+        },
+        {
+          "a": "cf",
+          "b": "alb"
+        },
+        {
+          "a": "alb",
+          "b": "w1"
+        },
+        {
+          "a": "alb",
+          "b": "w2"
+        },
+        {
+          "a": "w1",
+          "b": "rds"
+        },
+        {
+          "a": "w2",
+          "b": "rds"
+        },
+        {
+          "a": "onprem",
+          "b": "dms",
+          "dash": true
+        },
+        {
+          "a": "dms",
+          "b": "rds",
+          "dash": true,
+          "curve": 0.3
+        }
+      ],
+      "flows": [
+        {
+          "id": "req",
+          "c": "#CBA36B",
+          "speed": 200,
+          "path": [
+            "r53",
+            "cf",
+            "alb",
+            "w1",
+            "rds"
+          ]
+        },
+        {
+          "id": "mig",
+          "c": "#7AA116",
+          "speed": 150,
+          "path": [
+            "onprem",
+            "dms",
+            "rds"
+          ]
+        }
+      ],
+      "steps": []
+    }
+  }
+}

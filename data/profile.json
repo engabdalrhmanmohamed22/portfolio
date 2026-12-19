@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "title": "Abdalrahman Aldessouki — Cloud & DevOps Engineer",
+    "description": "Cloud & DevOps Engineer. AWS, Terraform, CI/CD automation. Open to internships, junior roles, and freelance infrastructure work.",
+    "lang": "en"
+  },
+  "brand": "Aldessouki",
+  "nav": [
+    { "label": "About", "href": "#about", "section": "about" },
+    { "label": "Services", "href": "#services", "section": "services" },
+    { "label": "Projects", "href": "#projects", "section": "projects" },
+    { "label": "Skills", "href": "#skills", "section": "skills" },
+    { "label": "Education", "href": "#education", "section": "education" }
+  ],
+  "nav_cta": { "label": "Hire Me", "href": "#contact" },
+  "hero": {
+    "roles": [
+      "Cloud & DevOps Engineer",
+      "AWS & Terraform Specialist",
+      "CI/CD That Rolls Back",
+      "Secure Networks by Default"
+    ],
+    "name_lines": ["Abdalrahman", "Aldessouki"],
+    "lead": [
+      "I design and automate cloud infrastructure — from Terraform-managed AWS environments to CI/CD pipelines that deploy with confidence. Currently sharpening these skills through an ",
+      { "b": "applied Cloud & DevOps training track" },
+      ", and open to internships, junior roles, and freelance work."
+    ],
+    "cta": [
+      { "label": "View Projects", "href": "#projects", "style": "primary" },
+      { "label": "Hire Me", "href": "#contact", "style": "ghost" }
+    ],
+    "photo": "img/profile.jpg",
+    "photo_alt": "Portrait of Abdalrahman Aldessouki",
+    "location_label": "Based in",
+    "location": "Cairo, Egypt"
+  },
+  "architecture": {
+    "eyebrow": "Architecture",
+    "title": "How the pieces fit",
+    "note": "The three-tier stack behind the projects: edge caching, a load balancer, private compute, managed data, and a hybrid link back to on-premises.",
+    "scene": "hub",
+    "badge": "live request flow",
+    "hint_desktop": "drag to orbit · click a node to open it full screen",
+    "hint_mobile": "drag to orbit · tap a node to open it full screen",
+    "legend": [
+      { "label": "request path", "style": "solid" },
+      { "label": "hybrid link to on-premises", "style": "dashed" }
+    ]
+  },
+  "about": {
+    "eyebrow": "About",
+    "title_lines": ["A cloud engineer", "who ships, not just plans."],
+    "paragraphs": [
+      [
+        "I'm a fourth-year ",
+        { "b": "Computer & Control Engineering" },
+        " student at El Shorouk Academy (expected 2027), with hands-on, certified experience across ",
+        { "b": "AWS" },
+        ", ",
+        { "b": "Huawei Cloud" },
+        ", and Linux systems."
+      ],
+      [
+        "I hold the ",
+        { "b": "AWS Certified Cloud Practitioner" },
+        " and ",
+        { "b": "Huawei HCIA-Cloud Computing" },
+        " certifications, and completed ",
+        { "n": 190, "suffix": "+" },
+        " hours of intensive cloud-engineering training through the National Telecommunication Institute (NTI) — including a ",
+        { "n": 70 },
+        "-hour advanced program I finished with a perfect score."
+      ],
+      [
+        "Day to day, that means provisioning VPCs and EC2 fleets, writing Terraform modules instead of clicking through consoles, and building GitHub Actions pipelines with OIDC authentication and automatic rollback — so deployments stay repeatable and safe to run more than once."
+      ]
+    ]
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "What I can build for you",
+    "note": "Freelance engagements delivered as working infrastructure — not slide decks.",
+    "cards": [
+      {
+        "num": "01",
+        "title": "Cloud Infrastructure Setup",
+        "text": "Design and provision AWS or Huawei Cloud environments — VPCs, compute, storage, IAM — built around least-privilege access."
+      },
+      {
+        "num": "02",
+        "title": "Infrastructure as Code",
+        "text": "Terraform modules that turn manual console work into version-controlled, repeatable infrastructure you can review and roll back."
+      },
+      {
+        "num": "03",
+        "title": "CI/CD Pipeline Automation",
+        "text": "GitHub Actions pipelines with test → build → deploy stages, OIDC federated auth, and automatic rollback on failure."
+      },
+      {
+        "num": "04",
+        "title": "Cost & Architecture Review",
+        "text": "Audit an existing setup for over-provisioning or missing auto-scaling, with a concrete remediation plan."
+      },
+      {
+        "num": "05",
+        "title": "Linux Server Administration",
+        "text": "Provisioning, hardening, and maintaining Ubuntu Server / OpenEuler instances — SSH hardening, firewalls, backups."
+      },
+      {
+        "num": "06",
+        "title": "Network & Security Config",
+        "text": "VPC/subnet design, security groups, NAT, and IAM policy work grounded in CCNA fundamentals."
+      }
+    ]
+  },
+  "projects_section": {
+    "eyebrow": "Projects",
+    "title": "Selected work",
+    "note": "Three builds in 3D. Open one to walk the whole architecture, orbit it, and pull any node apart."
+  },
+  "pipeline": {
+    "eyebrow": "Deployment pipeline",
+    "note": "push to main → live, behind a manual gate",
+    "stages": [
+      { "label": "Commit", "sub": "git push" },
+      { "label": "Test", "sub": "unit & lint" },
+      { "label": "Build", "sub": "image" },
+      { "label": "Approve", "sub": "manual gate" },
+      { "label": "Deploy", "sub": "OIDC → AWS" }
+    ]
+  },
+  "skills": {
+    "eyebrow": "Skills",
+    "title": "Tools & technologies",
+    "groups": [
+      {
+        "title": "Cloud Platforms",
+        "tags": ["EC2", "S3", "IAM", "VPC", "EBS", "RDS", "ElastiCache", "Auto Scaling", "ALB", "CloudWatch", "SNS", "Secrets Manager", "DMS", "Huawei ECS", "Huawei OBS", "CloudFront", "Route 53", "EFS", "Lambda", "EventBridge", "CloudTrail", "Systems Manager", "AWS Backup"]
+      },
+      {
+        "title": "DevOps & IaC",
+        "tags": ["Terraform (HCL)", "Git", "GitHub", "GitHub Actions", "OIDC Auth", "CI/CD Pipelines"]
+      },
+      {
+        "title": "Systems & Virtualization",
+        "tags": ["Ubuntu Server", "OpenEuler", "VMware vSphere", "Huawei FusionCompute", "RAID-5"]
+      },
+      {
+        "title": "Networking, Security & Code",
+        "tags": ["TCP/IP", "Subnets & NAT", "Firewall Rules", "SSH Hardening", "NACLs", "VPC Endpoints", "CCNA", "Python", "C++", "SQL"]
+      }
+    ]
+  },
+  "education": {
+    "eyebrow": "Education",
+    "title": "Academic background",
+    "degree": {
+      "period": "Sep 2022 – Jun 2027 (Expected)",
+      "title": "B.Sc. Computer & Control Engineering",
+      "school": "El Shorouk Academy, Faculty of Engineering — Cairo",
+      "coursework": "Coursework: OOP (C++), Data Structures, SQL, Computer Networking (CCNA), Embedded Systems, Operating Systems."
+    },
+    "status": {
+      "label": "Currently enrolled",
+      "text": "Applied Cloud & DevOps training track, building production-style infrastructure projects."
+    },
+    "certs_eyebrow": "Certifications",
+    "certs_title": "Credentials",
+    "certs": [
+      { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services — Aug 2026" },
+      { "name": "AWS Academy Graduate — Cloud Architecting", "issuer": "AWS Academy — Aug 2026" },
+      { "name": "HCIA-Cloud Computing V5.5", "issuer": "Huawei ICT Academy — Sep 2025" },
+      { "name": "Cloud Essentials", "issuer": "National Telecommunication Institute (NTI) — Sep 2025" }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's build something",
+    "note": "Have infrastructure to set up, automate, or clean up? Send a message with a short description of the project — I typically reply within a day.",
+    "links": [
+      { "glyph": "@", "label": "eng.abdalrhman.mohamed@gmail.com", "href": "mailto:eng.abdalrhman.mohamed@gmail.com" },
+      { "glyph": "#", "label": "+20 114 317 3642", "href": "tel:+201143173642" },
+      { "glyph": "Gh", "label": "github.com/engabdalrhmanmohamed22", "href": "https://github.com/engabdalrhmanmohamed22", "external": true },
+      { "glyph": "In", "label": "linkedin.com/in/abdalrahman-mohamed-farag", "href": "https://www.linkedin.com/in/abdalrahman-mohamed-farag/", "external": true }
+    ],
+    "form": {
+      "fields": [
+        { "name": "name", "label": "Name", "type": "text", "placeholder": "Jane Doe", "autocomplete": "name" },
+        { "name": "email", "label": "Email", "type": "email", "placeholder": "jane@company.com", "autocomplete": "email" },
+        { "name": "message", "label": "Message", "type": "textarea", "placeholder": "Tell me about your project...", "rows": 4 }
+      ],
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Thanks — your message is in. I reply within a day.",
+      "error": "That did not go through. Try again, or email eng.abdalrhman.mohamed@gmail.com directly."
+    }
+  },
+  "footer": {
+    "top_label": "↑ Back to top",
+    "note": "Abdalrahman Aldessouki · Cairo, Egypt"
+  }
+}
